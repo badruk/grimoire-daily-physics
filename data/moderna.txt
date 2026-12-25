@@ -1,0 +1,400 @@
+@moderna facile
+#N.19.1
+qQuanto vale il fattore di Lorentz $\gamma$ per $v=0.50c$? E per $v=0.95c$?
+hÈ $\gamma=\frac{1}{\sqrt{1-v^2/c^2}}$.
+a$1.15$ e $3.20$
+s$$\gamma = \frac{1}{\sqrt{1-0.25}} = 1.15
+s$$\gamma = \frac{1}{\sqrt{1-0.9025}} = 3.20
+sGli effetti relativistici diventano grandi solo vicino alla velocità della luce.
+c1/sqrt(1-.25) ~ 1.15
+c1/sqrt(1-.95**2) ~ 3.20
+#N.19.5
+qUn'asta lunga $2.0\u{m}$, misurata da chi viaggia con lei, si muove a $0.80c$ nella direzione della sua lunghezza. Quanto è lunga per chi la guarda da fermo?
+hLe lunghezze nella direzione del moto si contraggono: $L=\frac{L_0}{\gamma}$.
+a$L=1.2\u{m}$
+s$$L = L_0\sqrt{1-0.80^2} = 2.0\cdot 0.60 = 1.2\u{m}
+c2*sqrt(1-.64) ~ 1.2
+#O.28.6.fs-id3084928
+qQual è l'energia a riposo di un elettrone, in joule e in megaelettronvolt? La massa è $9.11\e{-31}\u{kg}$.
+hUsa $E=mc^2$. Un elettronvolt vale $1.60\e{-19}\u{J}$.
+a$8.20\e{-14}\u{J}$, cioè $0.512\u{MeV}$
+s$$E = 9.11\e{-31}\cdot(3.00\e{8})^2 = 8.20\e{-14}\u{J}
+s$$\frac{8.20\e{-14}}{1.60\e{-19}} = 5.12\e{5}\u{eV} = 0.512\u{MeV}
+cme*c**2 ~ 8.20e-14
+cme*c**2/e/1e6 ~ 0.512
+#O.29.3.fs-id1444344
+qQual è la frequenza di un fotone gamma da $1.00\u{MeV}$?
+hL'energia di un fotone è $E=hf$. Trasforma prima l'energia in joule.
+a$f=2.41\e{20}\u{Hz}$
+s$$E = 1.00\e{6}\cdot 1.60\e{-19} = 1.60\e{-13}\u{J}
+s$$f = \frac{E}{h} = \frac{1.60\e{-13}}{6.63\e{-34}} = 2.41\e{20}\u{Hz}
+c1e6*e/h ~ 2.41e20
+#O.29.2.fs-id1556226
+qPer estrarre un elettrone dall'argento servono $4.73\u{eV}$. Qual è la massima lunghezza d'onda della luce che può farlo? È luce visibile?
+hIl fotone deve avere almeno questa energia. È comodo usare $hc=1240\u{eV*nm}$.
+a$262\u{nm}$: è ultravioletto, non visibile
+s$$\lambda = \frac{hc}{E} = \frac{1240}{4.73} = 262\u{nm}
+sIl visibile va da circa $380$ a $750\u{nm}$, quindi questa luce non si vede.
+c1240/4.73 ~ 262
+#O.29.2.fs-id1260430
+qUna luce di $450\u{nm}$ colpisce una superficie di sodio, il cui lavoro di estrazione è $2.28\u{eV}$. Qual è la massima energia cinetica degli elettroni emessi?
+hÈ l'energia del fotone meno il lavoro di estrazione. Usa $hc=1240\u{eV*nm}$.
+a$E_c=0.48\u{eV}$
+s$$E = \frac{1240}{450} = 2.76\u{eV}
+s$$E_c = 2.76-2.28 = 0.48\u{eV}
+c1240/450 ~ 2.76
+c1240/450-2.28 ~ 0.48
+#N.21.1
+qUna stella ha la superficie a $1.0\e{4}\u{K}$. A quale lunghezza d'onda la sua emissione è massima? E per una gigante rossa a $3.0\e{3}\u{K}$?
+hUsa la legge di Wien, $\lambda T=2.90\e{-3}\u{m*K}$.
+a$290\u{nm}$ (ultravioletto) e $967\u{nm}$ (infrarosso)
+s$$\lambda = \frac{2.90\e{-3}}{1.0\e{4}} = 2.90\e{-7}\u{m} = 290\u{nm}
+s$$\lambda = \frac{2.90\e{-3}}{3.0\e{3}} = 9.67\e{-7}\u{m} = 967\u{nm}
+c2.9e-3/1e4 ~ 2.90e-7
+c2.9e-3/3e3 ~ 9.67e-7
+#N.22.2
+qQuale energia serve per ionizzare un atomo di idrogeno che si trova nello stato $n=2$?
+hI livelli dell'idrogeno sono $E_n=-\frac{13.6}{n^2}\u{eV}$.
+a$3.4\u{eV}$
+s$$E_2 = -\frac{13.6}{4} = -3.4\u{eV}
+sPer liberare l'elettrone bisogna portarlo a energia zero, quindi fornire $3.4\u{eV}$.
+c13.6/4 ~ 3.4
+#N.22.6
+qUn nucleo ha $26$ protoni e $30$ neutroni. Di quale elemento è, e qual è il suo numero di massa?
+hIl numero di protoni è il numero atomico, che identifica l'elemento.
+aFerro, con $A=56$
+sL'elemento con numero atomico $26$ è il ferro. Il numero di massa conta tutti i nucleoni:
+s$$A = Z+N = 26+30 = 56
+sÈ il ferro-56, uno dei nuclei più stabili.
+c26+30 ~ 56
+#N.22.10
+qUn reperto di legno contiene $\frac{1}{8}$ del carbonio-14 di un legno di oggi. Quanto è vecchio? Il tempo di dimezzamento è $5730$ anni.
+hQuante volte bisogna dimezzare per arrivare a un ottavo?
+a$17190$ anni
+sPoiché $\frac{1}{8}=\left(\frac{1}{2}\right)^3$, sono passati tre tempi di dimezzamento:
+s$$t = 3\cdot 5730 = 17190
+sIl legno ha circa $17$ mila anni.
+c3*5730 ~ 17190
+#N.22.7
+qIl polonio-210, con numero atomico $84$, decade emettendo una particella alfa. Quali sono numero atomico e numero di massa del nucleo che resta, e quale elemento è?
+hLa particella alfa è un nucleo di elio: $2$ protoni e $2$ neutroni.
+a$Z=82$, $A=206$: piombo-206
+sNel decadimento si conservano la carica e il numero di nucleoni:
+s$$Z = 84-2 = 82
+s$$A = 210-4 = 206
+sL'elemento con numero atomico $82$ è il piombo.
+c84-2 ~ 82
+c210-4 ~ 206
+#N.19.8
+qIl Sole irradia $3.83\e{26}\u{W}$. Quanta massa trasforma in energia ogni secondo?
+hOgni secondo $E=\Delta m\,c^2$.
+a$4.26\e{9}\u{kg}$
+sIn un secondo il Sole emette $3.83\e{26}\u{J}$:
+s$$\Delta m = \frac{E}{c^2} = \frac{3.83\e{26}}{(3.00\e{8})^2} = 4.26\e{9}\u{kg}
+sSono circa quattro milioni di tonnellate al secondo.
+c3.83e26/c**2 ~ 4.26e9
+#N.23.5
+qUn quasar ha redshift $z=4$. A quale lunghezza d'onda osserviamo la sua riga ultravioletta di $121.6\u{nm}$?
+hPer definizione $1+z$ è il rapporto tra lunghezza d'onda osservata ed emessa.
+a$608\u{nm}$
+s$$\lambda = (1+z)\lambda_0 = 5\cdot 121.6 = 608\u{nm}
+sPer l'espansione dell'universo la riga ultravioletta ci arriva come luce arancione.
+c5*121.6 ~ 608
+#N.22.3
+qNel modello di Bohr il raggio dell'orbita fondamentale dell'idrogeno è $5.29\e{-11}\u{m}$. Qual è il raggio dell'orbita con $n=3$?
+hI raggi crescono come $n^2$.
+a$r_3=4.76\e{-10}\u{m}$
+s$$r_3 = 3^2\cdot 5.29\e{-11} = 4.76\e{-10}\u{m}
+c9*5.29e-11 ~ 4.76e-10
+@moderna medio
+#N.19.3
+qUn muone a riposo vive in media $2.2\u{µs}$. Se viaggia a $0.95c$, quanto vive per chi lo osserva dal laboratorio? Quanta strada percorre in media?
+hNel laboratorio la vita è dilatata del fattore $\gamma$.
+a$7.0\u{µs}$, $2.0\u{km}$
+s$$\gamma = \frac{1}{\sqrt{1-0.95^2}} = 3.20
+s$$\Delta t = 3.20\cdot 2.2 = 7.0\u{µs}
+s$$d = 0.95c\,\Delta t = 2.0\e{3}\u{m} = 2.0\u{km}
+sSenza dilatazione percorrerebbe solo circa $627\u{m}$.
+c2.2/sqrt(1-.95**2) ~ 7.0
+c.95*c*2.2e-6/sqrt(1-.95**2) ~ 2.0e3
+c.95*c*2.2e-6 ~ 627
+#N.19.4
+qUn'astronave viaggia a $0.80c$ verso una stella che dista $4.0$ anni luce dalla Terra. Quanto dura il viaggio per la Terra? E per l'equipaggio? Quale distanza misura l'equipaggio?
+hL'orologio di bordo misura il tempo proprio, che è il più breve.
+a$5.0$ anni per la Terra, $3.0$ per l'equipaggio, che misura $2.4$ anni luce
+sPer la Terra:
+s$$t = \frac{4.0}{0.80} = 5.0
+sIl fattore $\sqrt{1-0.80^2}$ vale $0.60$. Per l'equipaggio:
+s$$t_0 = 5.0\cdot 0.60 = 3.0
+sAnche la distanza si contrae: $4.0\cdot 0.60=2.4$ anni luce.
+c4/.8 ~ 5.0
+c5*sqrt(1-.64) ~ 3.0
+c4*sqrt(1-.64) ~ 2.4
+#O.28.4.fs-id1357569
+qUn'astronave si avvicina alla Terra a $0.750c$ e lancia verso la Terra una sonda a $0.500c$ rispetto a sé. Quale velocità ha la sonda rispetto alla Terra? E se la lancia all'indietro?
+hLe velocità si compongono con $u=\frac{v+u'}{1+vu'/c^2}$.
+a$0.909c$ e $0.400c$, sempre verso la Terra
+sIn avanti:
+s$$\frac{0.750+0.500}{1+0.750\cdot 0.500} = \frac{1.250}{1.375} = 0.909
+sAll'indietro:
+s$$\frac{0.750-0.500}{1-0.750\cdot 0.500} = \frac{0.250}{0.625} = 0.400
+sNessuna delle due supera la velocità della luce.
+c1.25/1.375 ~ 0.909
+c.25/.625 ~ 0.400
+#O.28.2.fs-id1352226
+qUna particella vive $1.40\e{-16}\u{s}$ nel laboratorio, ma solo $0.840\e{-16}\u{s}$ nel sistema in cui è a riposo. A quale velocità si muove?
+hIl rapporto tra i due tempi è $\gamma$. Da $\gamma$ ricava la velocità.
+a$v=0.800c$
+s$$\gamma = \frac{1.40}{0.840} = 1.667
+s$$\frac{v}{c} = \sqrt{1-\frac{1}{\gamma^2}} = \sqrt{1-0.360} = 0.800
+c1.4/.84 ~ 1.667
+csqrt(1-(.84/1.4)**2) ~ 0.800
+#N.21.2
+qUna lampada emette $100\u{W}$ di luce con lunghezza d'onda $550\u{nm}$. Quanti fotoni emette ogni secondo?
+hTrova l'energia di un fotone, $\frac{hc}{\lambda}$. Quanti ne servono per fare $100\u{J}$?
+a$2.8\e{20}$ fotoni al secondo
+s$$E = \frac{hc}{\lambda} = \frac{6.63\e{-34}\cdot 3.00\e{8}}{550\e{-9}} = 3.62\e{-19}\u{J}
+s$$N = \frac{100}{3.62\e{-19}} = 2.8\e{20}
+ch*c/550e-9 ~ 3.62e-19
+c100/(h*c/550e-9) ~ 2.8e20
+#N.21.5
+qUn fotone X ha lunghezza d'onda $0.20\u{nm}$. Trova la sua energia, in kiloelettronvolt, e la sua quantità di moto.
+hUsa $E=\frac{hc}{\lambda}$, con $hc=1240\u{eV*nm}$, e $p=\frac{h}{\lambda}$.
+a$6.2\u{keV}$, $p=3.3\e{-24}\u{kg*m/s}$
+s$$E = \frac{1240}{0.20} = 6.2\e{3}\u{eV} = 6.2\u{keV}
+s$$p = \frac{6.63\e{-34}}{0.20\e{-9}} = 3.3\e{-24}\u{kg*m/s}
+c1240/.2 ~ 6.2e3
+ch/.2e-9 ~ 3.3e-24
+#O.29.2.fs-id1471553
+qUna luce viola di $400\u{nm}$ estrae dal sodio elettroni con energia cinetica massima $0.860\u{eV}$. Trova il lavoro di estrazione del sodio e la lunghezza d'onda di soglia.
+hIl lavoro di estrazione è l'energia del fotone meno quella dell'elettrone. Usa $hc=1240\u{eV*nm}$.
+a$W=2.24\u{eV}$, $\lambda_0=554\u{nm}$
+s$$E = \frac{1240}{400} = 3.10\u{eV}
+s$$W = 3.10-0.860 = 2.24\u{eV}
+sAlla soglia l'energia del fotone è proprio $W$:
+s$$\lambda_0 = \frac{1240}{2.24} = 554\u{nm}
+c3.1-.86 ~ 2.24
+c1240/2.24 ~ 554
+#N.21.4
+qCalcola la lunghezza d'onda di de Broglie di una pallina da tennis di $50\u{g}$ e di un elettrone, entrambi a $20\u{m/s}$. Perché non vediamo la diffrazione delle palline?
+hÈ $\lambda=\frac{h}{mv}$. La massa dell'elettrone è $9.11\e{-31}\u{kg}$.
+aPallina $6.6\e{-34}\u{m}$, elettrone $3.6\e{-5}\u{m}$
+s$$\lambda = \frac{6.63\e{-34}}{0.050\cdot 20} = 6.6\e{-34}\u{m}
+s$$\lambda = \frac{6.63\e{-34}}{9.11\e{-31}\cdot 20} = 3.6\e{-5}\u{m}
+sPer la pallina la lunghezza d'onda è molto più piccola di un nucleo: nessuna fenditura può mostrarne la diffrazione.
+ch/(.05*20) ~ 6.6e-34
+ch/(me*20) ~ 3.6e-5
+#N.22.1
+qUn atomo di idrogeno passa dal livello $n=4$ al livello $n=2$. Quale energia ha il fotone emesso, e quale lunghezza d'onda?
+hLa differenza tra i livelli è $13.6\left(\frac{1}{2^2}-\frac{1}{4^2}\right)\u{eV}$. Usa $hc=1240\u{eV*nm}$.
+a$2.55\u{eV}$, $486\u{nm}$ (azzurro)
+s$$E = 13.6\left(\frac{1}{4}-\frac{1}{16}\right) = 2.55\u{eV}
+s$$\lambda = \frac{1240}{2.55} = 486\u{nm}
+sÈ una delle righe visibili della serie di Balmer.
+c13.6*3/16 ~ 2.55
+c1240/2.55 ~ 486
+#N.22.9
+qUn campione di fosforo-32 ha attività iniziale $2.0\e{6}\u{Bq}$. Il tempo di dimezzamento è $14.3$ giorni. Quanto vale l'attività dopo $30$ giorni?
+hL'attività si dimezza ogni $14.3$ giorni: $A=A_0\left(\frac{1}{2}\right)^{t/T}$.
+a$A=4.7\e{5}\u{Bq}$
+sI tempi di dimezzamento trascorsi sono $\frac{30}{14.3}=2.10$:
+s$$A = 2.0\e{6}\cdot\left(\frac{1}{2}\right)^{2.10} = 4.7\e{5}\u{Bq}
+c30/14.3 ~ 2.10
+c2e6*.5**(30/14.3) ~ 4.7e5
+#N.19.9
+qIl nucleo di elio-4 ha massa $4.0015\u{u}$, mentre i suoi $4$ nucleoni separati hanno in tutto $4.0319\u{u}$. Trova l'energia di legame totale e quella per nucleone. Una unità di massa equivale a $931.5\u{MeV}$.
+hLa massa mancante è diventata energia di legame.
+a$28.3\u{MeV}$, cioè $7.1\u{MeV}$ per nucleone
+s$$\Delta m = 4.0319-4.0015 = 0.0304\u{u}
+s$$E = 0.0304\cdot 931.5 = 28.3\u{MeV}
+s$$\frac{28.3}{4} = 7.1\u{MeV}
+c.0304*931.5 ~ 28.3
+c.0304*931.5/4 ~ 7.1
+#O.29.7.fs-id1569524
+qLa velocità di un elettrone in un atomo è nota con un'incertezza di $2.0\e{3}\u{m/s}$. Qual è la minima incertezza sulla sua posizione? Confrontala con la dimensione dell'atomo, circa $0.1\u{nm}$.
+hUsa il principio di indeterminazione, $\Delta x\,\Delta p\geq\frac{h}{4\pi}$.
+a$\Delta x=29\u{nm}$, circa $290$ volte l'atomo
+s$$\Delta p = m\,\Delta v = 9.11\e{-31}\cdot 2.0\e{3} = 1.82\e{-27}\u{kg*m/s}
+s$$\Delta x = \frac{6.63\e{-34}}{4\pi\cdot 1.82\e{-27}} = 2.9\e{-8}\u{m} = 29\u{nm}
+sNon ha senso pensare all'elettrone come a un punto su un'orbita precisa.
+cme*2e3 ~ 1.82e-27
+ch/(4*pi*me*2e3) ~ 2.9e-8
+#N.23.4
+qUna galassia ha redshift $z=0.050$. Stima la sua velocità di allontanamento e la sua distanza, con costante di Hubble $H_0=70\u{km/s}$ per megaparsec.
+hPer redshift piccoli $v=zc$. Poi la legge di Hubble è $v=H_0d$.
+a$v=1.5\e{4}\u{km/s}$, $d=214\u{Mpc}$
+s$$v = zc = 0.050\cdot 3.00\e{5} = 1.5\e{4}\u{km/s}
+s$$d = \frac{v}{H_0} = \frac{1.5\e{4}}{70} = 214\u{Mpc}
+sUn parsec è $3.26$ anni luce: sono circa $700$ milioni di anni luce.
+c.05*3e5 ~ 1.5e4
+c1.5e4/70 ~ 214
+#0.14
+qUn elettrone parte da fermo ed è accelerato da una tensione di $100\u{V}$. Quale velocità raggiunge, e qual è la sua lunghezza d'onda di de Broglie?
+hL'energia cinetica è $eV$. A questa energia va bene la formula classica.
+a$v=5.9\e{6}\u{m/s}$, $\lambda=0.12\u{nm}$
+s$$v = \sqrt{\frac{2eV}{m}} = \sqrt{\frac{2\cdot 1.60\e{-17}}{9.11\e{-31}}} = 5.9\e{6}\u{m/s}
+s$$\lambda = \frac{h}{mv} = 1.2\e{-10}\u{m} = 0.12\u{nm}
+sÈ simile alla distanza tra gli atomi in un cristallo, che perciò diffrange gli elettroni.
+csqrt(2*e*100/me) ~ 5.9e6
+ch/sqrt(2*e*100*me) ~ 1.2e-10
+@moderna difficile
+#N.19.6
+qDue astronavi si allontanano dalla Terra in versi opposti, ciascuna a $0.90c$ rispetto alla Terra. Quale velocità ha una rispetto all'altra? Quale fattore $\gamma$ le corrisponde?
+hNon basta sommare: usa la composizione relativistica delle velocità.
+a$v=0.994c$, $\gamma=9.5$
+s$$\frac{v}{c} = \frac{0.90+0.90}{1+0.90^2} = \frac{1.80}{1.81} = 0.994
+sPer $\gamma$ serve il valore non arrotondato:
+s$$\gamma = \frac{1}{\sqrt{1-(1.80/1.81)^2}} = 9.5
+c1.8/1.81 ~ 0.994
+c1/sqrt(1-(1.8/1.81)**2) ~ 9.5
+#N.19.7
+qUn protone è accelerato a $0.99c$. Calcola la sua energia cinetica e confrontala con il valore classico $\frac{1}{2}mv^2$. La massa è $1.67\e{-27}\u{kg}$.
+hL'energia cinetica relativistica è $(\gamma-1)mc^2$.
+a$9.15\e{-10}\u{J}$, oltre $12$ volte il valore classico
+s$$\gamma = \frac{1}{\sqrt{1-0.99^2}} = 7.09
+s$$mc^2 = 1.67\e{-27}\cdot(3.00\e{8})^2 = 1.50\e{-10}\u{J}
+s$$E_c = 6.09\cdot 1.50\e{-10} = 9.15\e{-10}\u{J}
+sIl valore classico è
+s$$\frac{1}{2}mv^2 = 7.37\e{-11}\u{J}
+c1/sqrt(1-.99**2) ~ 7.09
+cmp*c**2 ~ 1.50e-10
+c(1/sqrt(1-.99**2)-1)*mp*c**2 ~ 9.15e-10
+c.5*mp*(.99*c)**2 ~ 7.37e-11
+#O.28.6.fs-id1284915
+qUn pione neutro ha energia a riposo $135\u{MeV}$. A riposo vive $0.840\e{-16}\u{s}$, ma nel laboratorio se ne misurano $1.40\e{-16}\u{s}$. Quanto valgono la sua energia cinetica e la sua quantità di moto, in $\u{MeV}$ e $\u{MeV/c}$?
+hIl rapporto dei tempi dà $\gamma$. Poi $E_c=(\gamma-1)mc^2$ e $E^2=(pc)^2+(mc^2)^2$.
+a$E_c=90.0\u{MeV}$, $p=180\u{MeV/c}$
+s$$\gamma = \frac{1.40}{0.840} = 1.667
+s$$E_c = 0.667\cdot 135 = 90.0\u{MeV}
+sL'energia totale è $E=135+90.0=225\u{MeV}$:
+s$$pc = \sqrt{225^2-135^2} = 180\u{MeV}
+c1.4/.84 ~ 1.667
+c(1.4/.84-1)*135 ~ 90.0
+csqrt(225**2-135**2) ~ 180
+#N.21.6
+qUn raggio X di $0.100\u{nm}$ è diffuso a $90°$ da un elettrone fermo. Trova la nuova lunghezza d'onda e l'energia ceduta all'elettrone. Usa $hc=1240\u{eV*nm}$.
+hÈ l'effetto Compton: $\Delta\lambda=\lambda_C(1-\cos\theta)$, con $\lambda_C=2.43\e{-3}\u{nm}$.
+a$0.1024\u{nm}$, $294\u{eV}$
+sA $90°$ il coseno è zero, quindi $\Delta\lambda=\lambda_C$:
+s$$\lambda' = 0.100+0.00243 = 0.1024\u{nm}
+sL'elettrone riceve la differenza tra le energie dei fotoni:
+s$$E = \frac{1240}{0.100}-\frac{1240}{0.10243} = 12400-12106
+s$$E = 294\u{eV}
+c.1+.00243 ~ 0.1024
+c1240/.10243 ~ 12106
+c12400-1240/.10243 ~ 294
+#O.29.2.fs-id1309710
+qUn laser da $2.00\u{mW}$ e $400\u{nm}$ illumina del calcio, il cui lavoro di estrazione è $2.71\u{eV}$. Se ogni fotone estrae un elettrone, quanti elettroni escono ogni secondo? Quale potenza portano via al massimo?
+hConta i fotoni al secondo. Ogni elettrone ha al massimo l'energia del fotone meno il lavoro di estrazione. Usa $hc=1240\u{eV*nm}$.
+a$4.03\e{15}$ al secondo, $0.25\u{mW}$
+sOgni fotone ha energia $\frac{1240}{400}=3.10\u{eV}=4.96\e{-19}\u{J}$:
+s$$N = \frac{2.00\e{-3}}{4.96\e{-19}} = 4.03\e{15}
+sOgni elettrone ha al massimo $3.10-2.71=0.39\u{eV}$:
+s$$P = 2.00\cdot\frac{0.39}{3.10} = 0.25\u{mW}
+c3.1*e ~ 4.96e-19
+c2e-3/(3.1*e) ~ 4.03e15
+c2*.39/3.1 ~ 0.25
+#N.21.10
+qUn neutrone termico ha energia cinetica $\frac{3}{2}k_BT$ con $T=300\u{K}$. Qual è la sua lunghezza d'onda? È adatto a studiare cristalli in cui gli atomi distano $0.3\u{nm}$? Usa $m=1.67\e{-27}\u{kg}$ e $k_B=1.38\e{-23}\u{J/K}$.
+hDall'energia si ricava $p=\sqrt{2mE}$, poi $\lambda=\frac{h}{p}$.
+a$\lambda=0.146\u{nm}$: sì
+s$$E = \frac{3}{2}\cdot 1.38\e{-23}\cdot 300 = 6.21\e{-21}\u{J}
+s$$p = \sqrt{2mE} = 4.55\e{-24}\u{kg*m/s}
+s$$\lambda = \frac{h}{p} = 1.46\e{-10}\u{m} = 0.146\u{nm}
+sÈ dello stesso ordine della distanza tra gli atomi, quindi il cristallo produce una diffrazione ben visibile.
+c1.5*kB*300 ~ 6.21e-21
+csqrt(2*mp*1.5*kB*300) ~ 4.55e-24
+ch/sqrt(2*mp*1.5*kB*300) ~ 1.46e-10
+#N.22.12
+qUna centrale nucleare ha potenza termica $3.0\u{GW}$. Ogni fissione di uranio-235 libera $200\u{MeV}$. Quanto uranio-235 si consuma in un giorno?
+hTrova quante fissioni servono in un giorno, poi trasformale in moli. Il numero di Avogadro è $6.02\e{23}$.
+a$3.2\u{kg}$
+sOgni fissione libera $200\e{6}\cdot 1.60\e{-19}=3.2\e{-11}\u{J}$. In un giorno:
+s$$E = 3.0\e{9}\cdot 86400 = 2.6\e{14}\u{J}
+s$$N = \frac{2.6\e{14}}{3.2\e{-11}} = 8.1\e{24}
+s$$m = \frac{8.1\e{24}}{6.02\e{23}}\cdot 235 = 3.2\e{3}\u{g} = 3.2\u{kg}
+c200e6*e ~ 3.2e-11
+c3e9*86400 ~ 2.6e14
+c3e9*86400/(200e6*e) ~ 8.1e24
+c3e9*86400/(200e6*e)/6.02e23*235 ~ 3.2e3
+#0.15
+qUna roccia contiene uranio-238, con tempo di dimezzamento $4.47\e{9}$ anni, e piombo-206 prodotto dal suo decadimento. Oggi per ogni $100$ atomi di uranio ce ne sono $60$ di piombo. Quanti anni ha la roccia, se all'inizio non c'era piombo?
+hOgni atomo di piombo era un atomo di uranio. Quanti atomi di uranio c'erano all'inizio?
+a$3.03\e{9}$ anni
+sAll'inizio c'erano $160$ atomi di uranio ogni $100$ di oggi:
+s$$\frac{100}{160} = \left(\frac{1}{2}\right)^{t/T}
+s$$t = T\frac{\ln 1.60}{\ln 2} = 4.47\e{9}\cdot 0.678 = 3.03\e{9}
+clog(1.6)/log(2) ~ 0.678
+c4.47e9*log(1.6)/log(2) ~ 3.03e9
+#0.16
+qLo ione $\text{He}^+$ ha un solo elettrone e nucleo di carica $Z=2$. Trova l'energia per ionizzarlo dallo stato fondamentale e la lunghezza d'onda emessa nel passaggio da $n=3$ a $n=2$.
+hPer un solo elettrone $E_n=-13.6\frac{Z^2}{n^2}\u{eV}$. Usa $hc=1240\u{eV*nm}$.
+a$54.4\u{eV}$, $164\u{nm}$
+sCon $Z^2=4$:
+s$$E_1 = -13.6\cdot 4 = -54.4\u{eV}
+sPer la transizione:
+s$$E = 54.4\left(\frac{1}{4}-\frac{1}{9}\right) = 7.56\u{eV}
+s$$\lambda = \frac{1240}{7.56} = 164\u{nm}
+sNell'idrogeno la stessa transizione dà una riga rossa, a $656\u{nm}$.
+c13.6*4 ~ 54.4
+c54.4*(1/4-1/9) ~ 7.56
+c1240/(54.4*5/36) ~ 164
+c1240/(13.6*5/36) ~ 656
+#0.17
+qUn elettrone è confinato in una scatola lunga $0.20\u{nm}$, con pareti impenetrabili. Trova l'energia minima e la lunghezza d'onda del fotone che lo porta dal primo al secondo livello.
+hNella scatola stanno onde stazionarie: $L=n\frac{\lambda}{2}$. Quindi $E_n=\frac{n^2h^2}{8mL^2}$.
+a$E_1=9.4\u{eV}$, $\lambda=44\u{nm}$
+s$$E_1 = \frac{(6.63\e{-34})^2}{8\cdot 9.11\e{-31}\cdot(2.0\e{-10})^2} = 1.51\e{-18}\u{J}
+sSono $9.4\u{eV}$. Il secondo livello ha energia quattro volte più grande:
+s$$\Delta E = 3E_1 = 28.3\u{eV}
+s$$\lambda = \frac{1240}{28.3} = 44\u{nm}
+ch**2/(8*me*4e-20) ~ 1.51e-18
+ch**2/(8*me*4e-20)/e ~ 9.4
+c3*h**2/(8*me*4e-20)/e ~ 28.3
+c1240/28.3 ~ 44
+#0.18
+qUn elettrone e un positrone, praticamente fermi, si annichilano producendo due fotoni uguali. Quale energia e quale lunghezza d'onda ha ciascuno? Perché non può essere prodotto un solo fotone? L'energia a riposo dell'elettrone è $511\u{keV}$.
+hUsa la conservazione dell'energia e quella della quantità di moto, con $hc=1240\u{eV*nm}$.
+a$511\u{keV}$, $2.43\e{-3}\u{nm}$
+sL'energia totale è quella a riposo delle due particelle, e si divide in parti uguali: $511\u{keV}$ per fotone.
+s$$\lambda = \frac{1240}{511\e{3}} = 2.43\e{-3}\u{nm}
+sLa quantità di moto iniziale è zero. Un solo fotone avrebbe $p=\frac{E}{c}$, diversa da zero. Due fotoni opposti invece la mantengono nulla.
+c1240/511e3 ~ 2.43e-3
+#0.19
+qNella fusione $\text{D}+\text{T}\to\text{He}+\text{n}$ le masse sono $2.01410\u{u}$, $3.01605\u{u}$, $4.00260\u{u}$ e $1.00867\u{u}$. Trova l'energia liberata. Se i nuclei iniziali sono quasi fermi, quanta ne prende il neutrone? Una unità di massa equivale a $931.5\u{MeV}$.
+hI due prodotti hanno quantità di moto uguali e opposte, quindi $E_c=\frac{p^2}{2m}$ è maggiore per il più leggero.
+a$17.6\u{MeV}$, di cui circa $14\u{MeV}$ al neutrone
+s$$\Delta m = 5.03015-5.01127 = 0.01888\u{u}
+s$$E = 0.01888\cdot 931.5 = 17.6\u{MeV}
+sCon la stessa quantità di moto, le energie cinetiche sono inversamente proporzionali alle masse:
+s$$E_n = 17.6\cdot\frac{4.00}{4.00+1.01} = 14\u{MeV}
+c2.01410+3.01605-4.00260-1.00867 ~ 0.01888
+c.01888*931.5 ~ 17.6
+c.01888*931.5*4.0026/5.01127 ~ 14
+#0.20
+qIl Sole ha raggio $6.96\e{8}\u{m}$ e superficie a $5770\u{K}$. Trova la potenza che irradia, come corpo nero, e l'intensità che arriva sulla Terra, a $1.50\e{11}\u{m}$. La costante di Stefan-Boltzmann è $5.67\e{-8}\u{W/(m^2*K^4)}$.
+hLa potenza è $P=\sigma ST^4$. A distanza $d$ si distribuisce su una sfera di raggio $d$.
+a$3.8\e{26}\u{W}$, $1.4\e{3}\u{W/m^2}$
+s$$S = 4\pi R^2 = 6.09\e{18}\u{m^2}
+s$$P = 5.67\e{-8}\cdot 6.09\e{18}\cdot 5770^4 = 3.8\e{26}\u{W}
+s$$I = \frac{P}{4\pi d^2} = 1.4\e{3}\u{W/m^2}
+sÈ la costante solare, misurata sopra l'atmosfera.
+c4*pi*6.96e8**2 ~ 6.09e18
+c5.67e-8*4*pi*6.96e8**2*5770**4 ~ 3.8e26
+c5.67e-8*(6.96e8/1.5e11)**2*5770**4 ~ 1.4e3
+#0.21
+qUn muone nasce a $10\u{km}$ di quota e scende a $0.995c$. A riposo la sua vita media è $2.2\u{µs}$. Quanto dura la discesa per la Terra e per il muone? Quale frazione dei muoni arriva a terra? E quale arriverebbe senza dilatazione del tempo?
+hConfronta la durata della discesa nel sistema del muone con la vita media: sopravvive la frazione $e^{-t_0/\tau}$.
+a$33.5\u{µs}$ e $3.35\u{µs}$; arriva il $22$%, invece di circa $2.4\e{-7}$
+s$$t = \frac{10^4}{0.995c} = 33.5\u{µs}
+s$$\gamma = \frac{1}{\sqrt{1-0.995^2}} = 10.0
+sPer il muone passano $t_0=\frac{t}{\gamma}=3.35\u{µs}$. La frazione che sopravvive è
+s$$e^{-3.35/2.2} = 0.22
+sSenza dilatazione sarebbe
+s$$e^{-33.5/2.2} = 2.4\e{-7}
+sI muoni che misuriamo al suolo confermano la relatività.
+c1e4/(.995*c)*1e6 ~ 33.5
+c1/sqrt(1-.995**2) ~ 10.0
+c1e10/(.995*c)*sqrt(1-.995**2) ~ 3.35
+cexp(-1e10/(.995*c)*sqrt(1-.995**2)/2.2) ~ 0.22
+cexp(-33.5/2.2) ~ 2.4e-7

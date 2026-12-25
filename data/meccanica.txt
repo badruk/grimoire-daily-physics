@@ -1,0 +1,402 @@
+@meccanica facile
+#D.Moto rettilineo uniforme 1
+qUn'auto viaggia a velocità costante $v=23\u{m/s}$. All'istante $t=4.5\u{s}$ si trova nella posizione $x=11\u{m}$. Dove si trova all'istante $t=12\u{s}$?
+hNel moto rettilineo uniforme lo spostamento è $\Delta x=v\,\Delta t$.
+a$x=183.5\u{m}$
+sTra i due istanti passano $\Delta t=12-4.5=7.5\u{s}$.
+s$$\Delta x = v\,\Delta t = 23\cdot 7.5 = 172.5\u{m}
+s$$x = 11+172.5 = 183.5\u{m}
+c11+23*(12-4.5) ~ 183.5
+#D.Moto rettilineo uniforme 3
+qUn ciclista che va a velocità costante si trova in $x_1=3.0\u{m}$ all'istante $t_1=2.0\u{s}$ e in $x_2=87\u{m}$ all'istante $t_2=12\u{s}$. Quanto vale la sua velocità, e in quale istante passa per $x=100\u{m}$?
+hPrima trova la velocità $v=\frac{\Delta x}{\Delta t}$, poi il tempo che serve per andare da $x_1$ a $100\u{m}$.
+a$v=8.4\u{m/s}$, $t=13.5\u{s}$
+s$$v = \frac{87-3.0}{12-2.0} = 8.4\u{m/s}
+sPer arrivare a $100\u{m}$ deve percorrere $97\u{m}$ da $x_1$:
+s$$t = 2.0+\frac{97}{8.4} = 13.5\u{s}
+c(87-3)/(12-2) ~ 8.4
+c2+97/8.4 ~ 13.5
+#D.Legge di Newton 1
+qUn uomo tira orizzontalmente un carretto di massa $m=22\u{kg}$ con una forza $F=12\u{N}$. Gli attriti sono trascurabili. Qual è l'accelerazione del carretto?
+hUsa la seconda legge della dinamica, $F=ma$.
+a$a=0.55\u{m/s^2}$
+s$$a = \frac{F}{m} = \frac{12}{22} = 0.55\u{m/s^2}
+c12/22 ~ 0.55
+#D.Legge di Newton 2
+qUn'automobile con due persone a bordo ha massa totale $m=1355\u{kg}$. Partendo da ferma raggiunge $100\u{km/h}$ in $12.5\u{s}$. Quale forza costante agisce su di essa?
+hTrasforma la velocità in m/s, trova l'accelerazione e poi usa $F=ma$.
+a$F=3.01\e{3}\u{N}$
+s$$v = \frac{100}{3.6} = 27.8\u{m/s}
+s$$a = \frac{v}{t} = \frac{27.8}{12.5} = 2.22\u{m/s^2}
+s$$F = ma = 3.01\e{3}\u{N}
+c100/3.6/12.5 ~ 2.22
+c1355*100/3.6/12.5 ~ 3.01e3
+#D.Moto uniformemente accelerato 13
+qUna motocicletta parte da ferma al verde di un semaforo con accelerazione costante $a=1.2\u{m/s^2}$. Dopo quanto tempo ha attraversato un incrocio largo $d=11\u{m}$?
+hPartendo da fermi, $d=\frac{1}{2}at^2$.
+a$t=4.3\u{s}$
+sSi ricava il tempo dalla legge oraria:
+s$$t = \sqrt{\frac{2d}{a}} = \sqrt{\frac{22}{1.2}} = 4.3\u{s}
+csqrt(22/1.2) ~ 4.3
+#N.9.2
+qDue pattinatori sul ghiaccio, di masse $m_1=70\u{kg}$ e $m_2=50\u{kg}$, sono fermi e si spingono l'uno contro l'altro. Il primo si allontana a $2.0\u{m/s}$. Con quale velocità si allontana il secondo?
+hLa quantità di moto totale prima della spinta è zero, e resta zero.
+a$v_2=2.8\u{m/s}$, in verso opposto al primo
+sLa quantità di moto totale si conserva, quindi le due quantità di moto hanno lo stesso modulo e versi opposti:
+s$$m_1v_1 = m_2v_2
+s$$v_2 = \frac{70\cdot 2.0}{50} = 2.8\u{m/s}
+c70*2/50 ~ 2.8
+#N.9.6
+qUna forza costante di $150\u{N}$ agisce per $0.40\u{s}$ su un corpo di massa $60\u{kg}$ inizialmente fermo. Calcola l'impulso della forza e la velocità finale del corpo.
+hL'impulso $I=F\,\Delta t$ è uguale alla variazione della quantità di moto.
+a$I=60\u{N*s}$, $v=1.0\u{m/s}$
+s$$I = F\,\Delta t = 150\cdot 0.40 = 60\u{N*s}
+sIl corpo parte da fermo, quindi $I=mv$:
+s$$v = \frac{I}{m} = \frac{60}{60} = 1.0\u{m/s}
+c150*0.40 ~ 60
+c150*0.40/60 ~ 1.0
+#N.8.4
+qUn'auto di massa $1500\u{kg}$ viaggia alla velocità costante di $25\u{m/s}$ su una strada orizzontale. La resistenza complessiva al moto vale $600\u{N}$. Quale potenza sviluppa il motore?
+hA velocità costante la forza del motore equilibra la resistenza. La potenza è $P=Fv$.
+a$P=15\u{kW}$
+sLa velocità è costante, quindi la forza risultante è nulla e il motore esercita $F=600\u{N}$. La massa non serve.
+s$$P = Fv = 600\cdot 25 = 15000\u{W} = 15\u{kW}
+c600*25/1000 ~ 15
+#N.26.2
+qSu un'altalena a bilico un bambino di $30\u{kg}$ siede a $1.5\u{m}$ dal fulcro. A quale distanza dal fulcro deve sedersi un adulto di $75\u{kg}$ per equilibrarlo?
+hPer l'equilibrio i momenti delle due forze peso devono avere lo stesso modulo.
+a$d=0.60\u{m}$
+sL'accelerazione di gravità si semplifica:
+s$$m_1\,d_1 = m_2\,d_2
+s$$d_2 = \frac{30\cdot 1.5}{75} = 0.60\u{m}
+c30*1.5/75 ~ 0.60
+#D.Legge di Stevin 1
+qIl cervello di una persona in piedi si trova $450\u{mm}$ più in alto del cuore. La densità del sangue è $1060\u{kg/m^3}$. Quale pressione minima deve fornire il cuore per farvi arrivare il sangue?
+hÈ la pressione di una colonna di sangue alta $h$: usa la legge di Stevin.
+a$p=4.68\e{3}\u{Pa}$
+s$$p = \rho g h = 1060\cdot 9.81\cdot 0.450 = 4.68\e{3}\u{Pa}
+sSono circa $35$ millimetri di mercurio.
+c1060*g*0.45 ~ 4.68e3
+c1060*g*0.45/133.3 ~ 35
+#D.Forza d'attrito radente 10
+qUn disco da hockey scivola sul ghiaccio con velocità iniziale $6.5\u{m/s}$ e si ferma dopo $12\u{s}$. Quanto vale il coefficiente di attrito dinamico tra disco e ghiaccio?
+hL'unica forza orizzontale è l'attrito, quindi la decelerazione è $a=\mu_d g$.
+a$\mu_d=0.055$
+sLa decelerazione è
+s$$a = \frac{6.5}{12} = 0.54\u{m/s^2}
+sDa $\mu_d mg=ma$ si ricava
+s$$\mu_d = \frac{a}{g} = 0.055
+c6.5/12 ~ 0.54
+c6.5/12/g ~ 0.055
+#D.Pendolo semplice 1
+qUn pendolo semplice compie $5$ piccole oscillazioni complete in $16\u{s}$. Quanto è lungo il filo?
+hTrova il periodo $T$, poi usa $T=2\pi\sqrt{\frac{L}{g}}$.
+a$L=2.5\u{m}$
+s$$T = \frac{16}{5} = 3.2\u{s}
+sSi ricava la lunghezza dalla formula del periodo:
+s$$L = \frac{gT^2}{4\pi^2} = \frac{9.81\cdot 3.2^2}{4\pi^2} = 2.5\u{m}
+cg*3.2**2/(4*pi**2) ~ 2.5
+#N.10.5
+qDa un foro nel fianco di un grande serbatoio aperto esce acqua. Il foro è $1.6\u{m}$ sotto la superficie libera. Con quale velocità esce l'acqua?
+hÈ la legge di Torricelli: la velocità è quella di un corpo caduto dalla stessa altezza.
+a$v=5.6\u{m/s}$
+s$$v = \sqrt{2gh} = \sqrt{2\cdot 9.81\cdot 1.6} = 5.6\u{m/s}
+csqrt(2*g*1.6) ~ 5.6
+#D.Potenza 10
+qPer le funzioni vitali un uomo consuma ogni giorno circa $10^7\u{J}$. A quale potenza media corrisponde?
+hLa potenza è energia diviso tempo. Quanti secondi ha un giorno?
+a$P=116\u{W}$
+sUn giorno dura $24\cdot 3600=86400\u{s}$.
+s$$P = \frac{E}{t} = \frac{10^7}{86400} = 116\u{W}
+sÈ più o meno la potenza di una vecchia lampadina a incandescenza.
+c1e7/86400 ~ 116
+@meccanica medio
+#D.Moto rettilineo uniforme 4
+qUn maratoneta corre a $4.50\u{m/s}$. Davanti a lui un altro corre a $3.80\u{m/s}$ con un vantaggio $d$. Il primo raggiunge il secondo dopo aver percorso $400\u{m}$. Quanto vale $d$?
+hI due corrono per lo stesso tempo. Quanta strada fa il secondo in quel tempo?
+a$d=62.2\u{m}$
+sIl primo impiega
+s$$t = \frac{400}{4.50} = 88.9\u{s}
+sNello stesso tempo il secondo percorre
+s$$s = 3.80\cdot 88.9 = 337.8\u{m}
+sIl vantaggio iniziale era $d=400-337.8=62.2\u{m}$.
+c400/4.5 ~ 88.9
+c400-3.8*400/4.5 ~ 62.2
+#D.Moto uniformemente accelerato 7
+qUn tuffatore si lancia verso l'alto a $2.1\u{m/s}$ da un trampolino alto $10\u{m}$ sull'acqua. Quanto dura il tuffo e con quale velocità entra in acqua?
+hCon l'asse verso l'alto e l'origine sull'acqua, $y=10+2.1\,t-\frac{1}{2}gt^2$.
+a$t=1.7\u{s}$, $v=14\u{m/s}$
+sLa velocità finale si trova senza il tempo:
+s$$v = \sqrt{v_0^2+2gh} = \sqrt{2.1^2+2\cdot 9.81\cdot 10} = 14\u{m/s}
+sLa velocità passa da $+2.1$ a $-14.2\u{m/s}$, con accelerazione $-g$:
+s$$t = \frac{2.1+14.2}{9.81} = 1.7\u{s}
+csqrt(2.1**2+2*g*10) ~ 14.2
+c(2.1+sqrt(2.1**2+2*g*10))/g ~ 1.7
+#N.3.14
+qUna palla è lanciata orizzontalmente a $5.0\u{m/s}$ da un tavolo alto $1.20\u{m}$. Trova il tempo di caduta, la distanza orizzontale percorsa e la velocità con cui tocca terra.
+hIl moto orizzontale è uniforme, quello verticale è una caduta da ferma. I due moti sono indipendenti.
+a$t=0.49\u{s}$, $x=2.5\u{m}$, $v=7.0\u{m/s}$
+s$$t = \sqrt{\frac{2h}{g}} = \sqrt{\frac{2.40}{9.81}} = 0.49\u{s}
+s$$x = v_0t = 5.0\cdot 0.49 = 2.5\u{m}
+sLa componente verticale finale è $v_y=gt=4.9\u{m/s}$:
+s$$v = \sqrt{5.0^2+4.9^2} = 7.0\u{m/s}
+csqrt(2.4/g) ~ 0.49
+c5*sqrt(2.4/g) ~ 2.5
+csqrt(25+2*g*1.2) ~ 7.0
+#D.Legge di Newton 3
+qUn genitore tira una slitta sul ghiaccio con una forza di $125\u{N}$ inclinata di $60°$ sopra l'orizzontale. Slitta e bambino hanno insieme massa $42\u{kg}$, e l'attrito è trascurabile. Trova l'accelerazione e la forza normale del ghiaccio.
+hScomponi la forza. Solo la componente orizzontale accelera la slitta, quella verticale alleggerisce l'appoggio.
+a$a=1.5\u{m/s^2}$, $N=304\u{N}$
+s$$a = \frac{F\cos 60°}{m} = \frac{62.5}{42} = 1.5\u{m/s^2}
+sIn verticale le forze si equilibrano:
+s$$N = mg-F\sin 60° = 412-108 = 304\u{N}
+c125*cosd(60)/42 ~ 1.5
+c42*g-125*sind(60) ~ 304
+#N.6.8
+qDue blocchi di masse $m_1=2.0\u{kg}$ e $m_2=3.0\u{kg}$ sono legati da una fune su un piano orizzontale liscio. Una forza orizzontale $F=20\u{N}$ tira il blocco $1$. Quanto valgono l'accelerazione e la tensione della fune?
+hApplica la seconda legge prima ai due blocchi insieme, poi al solo blocco $2$.
+a$a=4.0\u{m/s^2}$, $T=12\u{N}$
+sI due blocchi si muovono insieme:
+s$$a = \frac{F}{m_1+m_2} = \frac{20}{5.0} = 4.0\u{m/s^2}
+sIl blocco $2$ è accelerato soltanto dalla fune:
+s$$T = m_2a = 3.0\cdot 4.0 = 12\u{N}
+c20/5 ~ 4.0
+c3*20/5 ~ 12
+#D.Forza d'attrito radente 4
+qUna cassa ferma di massa $40\u{kg}$ viene tirata con una forza orizzontale di $60\u{N}$. Dopo $6.2\u{s}$ la sua velocità è $3.4\u{m/s}$. Quanto vale la forza di attrito dinamico?
+hTrova l'accelerazione dai dati del moto. La forza risultante è $ma$.
+a$F_a=38\u{N}$
+s$$a = \frac{3.4}{6.2} = 0.55\u{m/s^2}
+sLa risultante è $F-F_a=ma$, da cui
+s$$F_a = F-ma = 60-40\cdot 0.55 = 38\u{N}
+c3.4/6.2 ~ 0.55
+c60-40*3.4/6.2 ~ 38
+#D.Fili e carrucole 5
+qUn corpo di massa $14\u{kg}$ è sostenuto da due fili: uno orizzontale e uno inclinato di $40°$ rispetto all'orizzontale. Trova le tensioni dei due fili.
+hIl peso è equilibrato soltanto dalla componente verticale del filo obliquo.
+aFilo orizzontale $164\u{N}$, filo obliquo $214\u{N}$
+sIn verticale: $T_2\sin 40°=mg$, quindi
+s$$T_2 = \frac{14\cdot 9.81}{\sin 40°} = 214\u{N}
+sIn orizzontale:
+s$$T_1 = T_2\cos 40° = 164\u{N}
+c14*g/sind(40) ~ 214
+c14*g/tand(40) ~ 164
+#N.8.7
+qUna molla con $k=350\u{N/m}$ è compressa di $8.0\u{cm}$ e tiene appoggiato un cubetto di $0.20\u{kg}$ su un piano orizzontale liscio. La molla viene liberata. Con quale velocità parte il cubetto?
+hL'energia elastica della molla diventa tutta energia cinetica.
+a$v=3.3\u{m/s}$
+s$$\frac{1}{2}kx^2 = \frac{1}{2}mv^2
+s$$v = x\sqrt{\frac{k}{m}} = 0.080\sqrt{\frac{350}{0.20}} = 3.3\u{m/s}
+c0.08*sqrt(350/0.2) ~ 3.3
+#N.3.16
+qUn pallone è calciato a $20\u{m/s}$ con un angolo di $30°$ sul terreno orizzontale. Trova il tempo di volo, l'altezza massima e la gittata.
+hLe componenti iniziali sono $v_x=v_0\cos 30°$ e $v_y=v_0\sin 30°$. La salita dura quanto la discesa.
+a$t=2.0\u{s}$, $h=5.1\u{m}$, $G=35\u{m}$
+s$$v_y = 20\sin 30° = 10\u{m/s}
+s$$t = \frac{2v_y}{g} = \frac{20}{9.81} = 2.0\u{s}
+s$$h = \frac{v_y^2}{2g} = \frac{100}{19.62} = 5.1\u{m}
+s$$G = v_xt = 17.3\cdot 2.04 = 35\u{m}
+c2*20*sind(30)/g ~ 2.0
+c(20*sind(30))**2/2/g ~ 5.1
+c20*cosd(30)*2*20*sind(30)/g ~ 35
+#D.Moto circolare uniforme 2
+qUn ragazzo fa roteare un sasso legato a una corda di $0.52\u{m}$, a $1.6$ giri al secondo. Trova la velocità del sasso e la sua accelerazione centripeta.
+hIn un giro il sasso percorre una circonferenza. Poi $a_c=\frac{v^2}{r}$.
+a$v=5.2\u{m/s}$, $a_c=53\u{m/s^2}$
+s$$v = 2\pi r f = 2\pi\cdot 0.52\cdot 1.6 = 5.2\u{m/s}
+s$$a_c = \frac{v^2}{r} = \frac{5.23^2}{0.52} = 53\u{m/s^2}
+sÈ più di cinque volte l'accelerazione di gravità.
+c2*pi*0.52*1.6 ~ 5.2
+c(2*pi*1.6)**2*0.52 ~ 53
+#N.10.1
+qUna sfera di metallo ha volume $200\u{cm^3}$ e massa $1.80\u{kg}$, ed è tutta immersa in acqua. Calcola la spinta di Archimede e il peso apparente della sfera.
+hLa spinta è il peso dell'acqua spostata. Attento a trasformare i centimetri cubi in metri cubi.
+aSpinta $1.96\u{N}$, peso apparente $15.7\u{N}$
+sIl volume è $2.00\e{-4}\u{m^3}$.
+s$$S = \rho gV = 1000\cdot 9.81\cdot 2.00\e{-4} = 1.96\u{N}
+s$$P-S = 1.80\cdot 9.81-1.96 = 15.7\u{N}
+c1000*g*2e-4 ~ 1.96
+c1.8*g-1000*g*2e-4 ~ 15.7
+#O.7.4.fs-id1088644
+qUn vagone della metropolitana di massa $5.00\e{5}\u{kg}$ arriva a $0.500\u{m/s}$ contro un grande respingente a molla, che lo ferma in $0.400\u{m}$. Quanto vale la costante elastica della molla?
+hTutta l'energia cinetica del vagone diventa energia elastica.
+a$k=7.81\e{5}\u{N/m}$
+sDa $\frac{1}{2}mv^2=\frac{1}{2}kx^2$:
+s$$k = m\frac{v^2}{x^2} = 5.00\e{5}\cdot\frac{0.500^2}{0.400^2}
+s$$k = 7.81\e{5}\u{N/m}
+c5e5*.5**2/.4**2 ~ 7.81e5
+#N.13.3
+qMarte ha massa $6.42\e{23}\u{kg}$ e raggio $3.39\e{6}\u{m}$. Quanto vale l'accelerazione di gravità alla sua superficie? E quanto peserebbe lì una persona di $60\u{kg}$?
+hUguaglia il peso $mg$ alla forza di gravitazione universale.
+a$g_M=3.73\u{m/s^2}$, $P=224\u{N}$
+s$$g_M = \frac{GM}{R^2} = \frac{6.67\e{-11}\cdot 6.42\e{23}}{(3.39\e{6})^2} = 3.73\u{m/s^2}
+s$$P = mg_M = 60\cdot 3.73 = 224\u{N}
+sSulla Terra la stessa persona pesa circa $589\u{N}$.
+cG*6.42e23/3.39e6**2 ~ 3.73
+c60*G*6.42e23/3.39e6**2 ~ 224
+c60*g ~ 589
+#D.Potenza 8
+qUn montacarichi di potenza $2.0\u{kW}$ solleva a velocità costante un carico di $150\u{kg}$ per un dislivello di $12\u{m}$. A quale velocità sale, e quanto tempo impiega?
+hA velocità costante la forza è uguale al peso del carico, e $P=Fv$.
+a$v=1.4\u{m/s}$, $t=8.8\u{s}$
+s$$F = mg = 150\cdot 9.81 = 1472\u{N}
+s$$v = \frac{P}{F} = \frac{2000}{1472} = 1.4\u{m/s}
+s$$t = \frac{mgh}{P} = \frac{1472\cdot 12}{2000} = 8.8\u{s}
+c150*g ~ 1472
+c2000/(150*g) ~ 1.4
+c150*g*12/2000 ~ 8.8
+@meccanica difficile
+#D.Moto uniformemente accelerato 22
+qUna pietra cade verticalmente davanti a una finestra alta $1.5\u{m}$ e la attraversa tutta in $0.20\u{s}$. Da quale altezza, sopra il bordo superiore della finestra, è stata lasciata cadere?
+hTrova prima la velocità $v_1$ con cui la pietra arriva al bordo superiore.
+a$h=2.2\u{m}$
+sNella finestra vale $1.5=v_1t+\frac{1}{2}gt^2$, quindi
+s$$v_1 = \frac{1.5}{0.20}-\frac{9.81\cdot 0.20}{2} = 6.5\u{m/s}
+sLa pietra ha acquistato questa velocità cadendo da ferma:
+s$$h = \frac{v_1^2}{2g} = \frac{6.52^2}{19.62} = 2.2\u{m}
+c1.5/.2-g*.1 ~ 6.5
+c(1.5/.2-g*.1)**2/2/g ~ 2.2
+#D.Moto parabolico 14
+qUn atleta lancia il peso da un'altezza di $1.80\u{m}$, con un angolo di $40°$ sopra l'orizzontale. Il peso cade a $22\u{m}$ di distanza. Con quale velocità è stato lanciato?
+hElimina il tempo: $t=\frac{D}{v_0\cos 40°}$, e a terra $y=0$.
+a$v_0=14\u{m/s}$
+sNell'istante della caduta
+s$$0 = h+D\tan 40°-\frac{gD^2}{2v_0^2\cos^2 40°}
+sSi ricava la velocità:
+s$$v_0 = \sqrt{\frac{gD^2}{2(h+D\tan 40°)\cos^2 40°}}
+s$$v_0 = \sqrt{\frac{4748}{2\cdot 20.3\cdot 0.587}} = 14\u{m/s}
+c1.8+22*tand(40) ~ 20.3
+csqrt(g*22**2/(2*(1.8+22*tand(40))*cosd(40)**2)) ~ 14
+#N.6.6
+qUn blocco di $5.0\u{kg}$ scivola lungo un piano inclinato di $25°$. Il coefficiente di attrito dinamico è $0.20$. Trova l'accelerazione, e la velocità dopo $3.0\u{m}$ se parte da fermo.
+hLungo il piano agiscono $mg\sin\alpha$ verso il basso e l'attrito $\mu_d mg\cos\alpha$ verso l'alto.
+a$a=2.4\u{m/s^2}$, $v=3.8\u{m/s}$
+sLa massa si semplifica:
+s$$a = g(\sin 25°-\mu_d\cos 25°)
+s$$a = 9.81(0.423-0.181) = 2.4\u{m/s^2}
+s$$v = \sqrt{2as} = \sqrt{2\cdot 2.37\cdot 3.0} = 3.8\u{m/s}
+cg*(sind(25)-.2*cosd(25)) ~ 2.37
+csqrt(2*3*g*(sind(25)-.2*cosd(25))) ~ 3.8
+#D.Conservazione della quantità di moto 5
+qUn proiettile di $3.5\u{g}$ si conficca in un blocco di legno di $2.3\u{kg}$ appeso a un filo. Dopo l'urto il blocco sale di $7.4\u{cm}$. Quale velocità aveva il proiettile?
+hNell'urto si conserva la quantità di moto ma non l'energia. Nella salita si conserva l'energia.
+a$v=7.9\e{2}\u{m/s}$
+sSubito dopo l'urto blocco e proiettile hanno velocità
+s$$V = \sqrt{2gh} = \sqrt{2\cdot 9.81\cdot 0.074} = 1.20\u{m/s}
+sNell'urto $mv=(M+m)V$:
+s$$v = \frac{2.3035}{0.0035}\cdot 1.20 = 7.9\e{2}\u{m/s}
+csqrt(2*g*.074) ~ 1.20
+c2.3035/.0035*sqrt(2*g*.074) ~ 7.9e2
+#N.8.8
+qUn pendolo è formato da una massa di $0.50\u{kg}$ e da un filo di $0.80\u{m}$. Viene spostato di $30°$ dalla verticale e lasciato andare. Trova la velocità nel punto più basso e la tensione del filo in quel punto.
+hUsa la conservazione dell'energia. In basso la risultante tra tensione e peso è la forza centripeta.
+a$v=1.45\u{m/s}$, $T=6.2\u{N}$
+sLa massa scende di
+s$$h = L(1-\cos 30°) = 0.107\u{m}
+s$$v = \sqrt{2gh} = 1.45\u{m/s}
+sNel punto più basso $T-mg=\frac{mv^2}{L}$:
+s$$T = 0.50\left(9.81+\frac{1.45^2}{0.80}\right) = 6.2\u{N}
+c.8*(1-cosd(30)) ~ 0.107
+csqrt(2*g*.8*(1-cosd(30))) ~ 1.45
+c.5*g*(3-2*cosd(30)) ~ 6.2
+#D.Forza d'attrito 2
+qUno sciatore parte da fermo su un pendio lungo $100\u{m}$ e inclinato di $40°$. Il coefficiente di attrito dinamico è $0.15$. Con quale velocità arriva in fondo?
+hIl lavoro dell'attrito è uguale alla variazione di energia meccanica.
+a$v=32\u{m/s}$
+sL'altezza iniziale è $L\sin 40°$, e l'attrito vale $\mu_d mg\cos 40°$:
+s$$\frac{1}{2}mv^2 = mgL\sin 40°-\mu_d mgL\cos 40°
+s$$v = \sqrt{2gL(\sin 40°-\mu_d\cos 40°)}
+s$$v = \sqrt{1962\cdot 0.528} = 32\u{m/s}
+csind(40)-.15*cosd(40) ~ 0.528
+csqrt(2*g*100*(sind(40)-.15*cosd(40))) ~ 32
+#N.9.1
+qUn carrello di $5.0\u{kg}$ che si muove a $3.0\u{m/s}$ urta elasticamente un carrello fermo di $2.0\u{kg}$, su una rotaia senza attrito. Quali sono le velocità dopo l'urto?
+hSi conservano quantità di moto ed energia cinetica. Conviene ricordare che la velocità relativa si inverte.
+a$v_1=1.3\u{m/s}$, $v_2=4.3\u{m/s}$, nel verso iniziale
+sLe due condizioni sono
+s$$5.0v_1+2.0v_2 = 15
+s$$v_2-v_1 = 3.0
+sSostituendo $v_2=v_1+3.0$ nella prima:
+s$$7.0v_1 = 9.0
+s$$v_1 = 1.3\u{m/s}
+s$$v_2 = 4.3\u{m/s}
+c9/7 ~ 1.3
+c9/7+3 ~ 4.3
+#D.Forza elastica 4
+qSu un piano orizzontale liscio un corpo di $1.3\u{kg}$ ruota attaccato a una molla con $k=22\u{N/m}$, lunga a riposo $50\u{cm}$. Durante la rotazione la molla è allungata di $10\u{cm}$. Quanto vale la velocità del corpo?
+hLa forza elastica fa da forza centripeta. Il raggio è la lunghezza della molla allungata.
+a$v=1.0\u{m/s}$
+sIl raggio è $r=0.60\u{m}$, e la forza è
+s$$F = k\,\Delta x = 22\cdot 0.10 = 2.2\u{N}
+sDa $F=\frac{mv^2}{r}$:
+s$$v = \sqrt{\frac{Fr}{m}} = \sqrt{\frac{2.2\cdot 0.60}{1.3}} = 1.0\u{m/s}
+c22*.1 ~ 2.2
+csqrt(2.2*.6/1.3) ~ 1.0
+#N.13.5
+qLa Stazione Spaziale Internazionale orbita a $400\u{km}$ di quota. Trova la sua velocità e il periodo dell'orbita. Per la Terra $M=5.97\e{24}\u{kg}$ e $R=6.37\e{6}\u{m}$.
+hLa forza di gravità fa da forza centripeta. Il raggio dell'orbita si misura dal centro della Terra.
+a$v=7.67\e{3}\u{m/s}$, $T=92\u{min}$
+sIl raggio dell'orbita è $r=6.77\e{6}\u{m}$. Da $\frac{GMm}{r^2}=\frac{mv^2}{r}$:
+s$$v = \sqrt{\frac{GM}{r}} = 7.67\e{3}\u{m/s}
+s$$T = \frac{2\pi r}{v} = 5.55\e{3}\u{s} = 92\u{min}
+csqrt(G*5.97e24/6.77e6) ~ 7.67e3
+c2*pi*6.77e6/sqrt(G*5.97e24/6.77e6) ~ 5.55e3
+c2*pi*6.77e6/sqrt(G*5.97e24/6.77e6)/60 ~ 92
+#D.Centro di massa 4
+qUna barca di $80\u{kg}$, lunga $4.5\u{m}$, è ferma con la prua contro il molo. Ai due estremi ci sono due ragazzi di $50\u{kg}$ e $60\u{kg}$. I due si scambiano di posto. Di quanto si sposta la barca? L'attrito con l'acqua è trascurabile.
+hNon ci sono forze esterne orizzontali: il centro di massa del sistema resta fermo.
+a$d=24\u{cm}$
+sRispetto alla barca, i ragazzi si spostano di $4.5\u{m}$ in versi opposti. Se la barca si sposta di $d$, il centro di massa resta fermo quando
+s$$(50+60+80)\,d = (60-50)\cdot 4.5
+s$$d = \frac{45}{190} = 0.24\u{m} = 24\u{cm}
+c45/190 ~ 0.24
+c4500/190 ~ 24
+#N.26.3
+qUn'asta omogenea di $8.0\u{kg}$ e lunga $2.0\u{m}$ è incernierata a una parete. La tiene orizzontale un cavo fissato all'estremo libero, che forma $30°$ con l'asta. Trova la tensione del cavo e le componenti della forza della cerniera.
+hScegli la cerniera come polo dei momenti: la sua forza non compare nell'equazione.
+a$T=78\u{N}$, cerniera: $68\u{N}$ in orizzontale e $39\u{N}$ in verticale
+sIl peso è applicato a metà dell'asta:
+s$$T\sin 30°\cdot 2.0 = mg\cdot 1.0
+s$$T = \frac{78.5}{2\cdot 0.50} = 78\u{N}
+sPer l'equilibrio delle forze:
+s$$F_x = T\cos 30° = 68\u{N}
+s$$F_y = mg-T\sin 30° = 39\u{N}
+c8*g/2/sind(30) ~ 78
+c8*g*cosd(30) ~ 68
+c8*g/2 ~ 39
+#D.Portata e teorema di Bernoulli 6
+qUn tubo orizzontale passa dal diametro di $2.8\u{cm}$ a quello di $1.6\u{cm}$. Tra i due tratti la pressione dell'acqua scende di $7.5\u{kPa}$. Trova la velocità dell'acqua nei due tratti.
+hUsa la conservazione della portata, $v_1d_1^2=v_2d_2^2$, insieme al teorema di Bernoulli.
+a$v_1=1.3\u{m/s}$, $v_2=4.1\u{m/s}$
+sDalla portata:
+s$$v_2 = \left(\frac{2.8}{1.6}\right)^2v_1 = 3.06v_1
+sDa Bernoulli, con $\Delta p=\frac{1}{2}\rho(v_2^2-v_1^2)$:
+s$$7500 = 500(9.38-1)v_1^2
+s$$v_1 = \sqrt{\frac{15}{8.38}} = 1.3\u{m/s}
+s$$v_2 = 3.06\cdot 1.34 = 4.1\u{m/s}
+c(2.8/1.6)**2 ~ 3.06
+csqrt(15/((2.8/1.6)**4-1)) ~ 1.3
+c(2.8/1.6)**2*sqrt(15/((2.8/1.6)**4-1)) ~ 4.1
+#D.Legge di Archimede 1
+qUn'asse di legno di volume $0.030\u{m^3}$ e densità $687\u{kg/m^3}$ galleggia in mare, dove l'acqua ha densità $1025\u{kg/m^3}$. Quale volume è immerso? Quale massa bisogna appoggiarvi sopra perché l'asse sia appena tutta immersa?
+hNel galleggiamento la spinta di Archimede è uguale al peso totale.
+aVolume immerso $0.020\u{m^3}$, massa $10\u{kg}$
+sL'asse galleggia quando $\rho_a V_i=\rho V$:
+s$$V_i = \frac{687}{1025}\cdot 0.030 = 0.020\u{m^3}
+sCon l'asse tutta immersa la spinta deve reggere anche la massa $m$:
+s$$m = (\rho_a-\rho)V = 338\cdot 0.030 = 10\u{kg}
+c687/1025*.03 ~ 0.020
+c338*.03 ~ 10
+#N.3.6
+qUn sasso cade da fermo in un pozzo, e il tonfo si sente $2.50\u{s}$ dopo averlo lasciato. Quanto è profondo il pozzo? Tieni conto che il suono viaggia a $343\u{m/s}$.
+hIl tempo misurato è la somma di due tempi: la caduta del sasso e la risalita del suono.
+a$h=28.6\u{m}$
+sSia $t$ il tempo di caduta. Sasso e suono percorrono la stessa distanza:
+s$$\frac{1}{2}gt^2 = 343(2.50-t)
+s$$4.905t^2+343t-857.5 = 0
+sLa soluzione positiva è $t=2.416\u{s}$, quindi
+s$$h = 343(2.50-2.416) = 28.6\u{m}
+sTrascurando il tempo del suono si troverebbero $30.7\u{m}$.
+c(-343+sqrt(343**2+4*4.905*857.5))/9.81 ~ 2.416
+c4.905*((-343+sqrt(343**2+4*4.905*857.5))/9.81)**2 ~ 28.6
+c4.905*2.5**2 ~ 30.7

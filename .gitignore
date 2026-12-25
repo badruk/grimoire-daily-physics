@@ -1,0 +1,6 @@
+/target/
+docs/superpowers/
+.superpowers/
+*.local.*
+/headless-root/
+__pycache__/

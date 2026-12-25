@@ -1,0 +1,24 @@
+name: Daily Physics
+id: io.github.badruk.daily-physics
+type: widget
+version: 0.1.0
+author: Davide Barbieri
+description: Un problema di fisica liceale al giorno, per argomento e livello, con aiuto, risposta e soluzione.
+license: MIT AND CC-BY-NC-SA-4.0
+repository: https://github.com/badruk/grimoire-daily-physics
+min_grimoire_version: 2.3.0
+platforms: [all]
+artifact:
+  path: daily-physics.bin
+  sha256: 9ad289f374e80a91037f6b936af0868f9092c08736d6669201aed5756f064023
+  size: 170832
+capabilities: [editor:overlay, storage:widget-local]
+spec:
+  runtime: wasm
+  icon: notebook
+  minimizable: true
+  size:
+    mode: resizable
+    default: [1000, 1300]
+    min: [900, 1000]
+    max: [1302, 1736]

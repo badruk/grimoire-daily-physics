@@ -1,0 +1,385 @@
+@onde facile
+#N.11.8
+qUn sub vede un lampo e sente il tuono $2.5\u{s}$ dopo. A quale distanza è caduto il fulmine? Il suono viaggia a $343\u{m/s}$.
+hLa luce arriva praticamente subito: il ritardo è il tempo di viaggio del suono.
+a$d=858\u{m}$
+s$$d = vt = 343\cdot 2.5 = 858\u{m}
+c343*2.5 ~ 858
+#O.17.2.fs-id3451972
+qUna cantante lirica emette una nota acuta di frequenza $1200\u{Hz}$. Qual è la lunghezza d'onda, se il suono viaggia a $345\u{m/s}$?
+hVale $v=\lambda f$.
+a$\lambda=0.288\u{m}$
+s$$\lambda = \frac{v}{f} = \frac{345}{1200} = 0.288\u{m}
+c345/1200 ~ 0.288
+#O.16.9.fs-id2682886
+qAlcuni ragazzi scuotono un ponte di corda due volte al secondo, e vedono le creste delle onde a $8.00\u{m}$ l'una dall'altra. A quale velocità si propagano le onde?
+hLa distanza tra due creste è la lunghezza d'onda.
+a$v=16.0\u{m/s}$
+sLa frequenza è $2.00\u{Hz}$ e la lunghezza d'onda $8.00\u{m}$:
+s$$v = \lambda f = 8.00\cdot 2.00 = 16.0\u{m/s}
+c8*2 ~ 16.0
+#N.11.10
+qDue diapason suonano insieme, uno a $256\u{Hz}$ e uno a $260\u{Hz}$. Che cosa sente chi ascolta, e con quale frequenza?
+hLe due frequenze sono vicine: il volume del suono cresce e cala regolarmente.
+aSente battimenti con frequenza $4\u{Hz}$
+sLe due onde sono a volte in fase e a volte in opposizione di fase. L'intensità varia con frequenza
+s$$f_b = 260-256 = 4\u{Hz}
+sIl suono si rinforza quattro volte al secondo.
+c260-256 ~ 4
+#O.14.2.fs-id3034501
+qPer sterilizzarlo, un biberon di vetro di $50.0\u{g}$ va scaldato da $22.0\u{°C}$ a $95.0\u{°C}$. Quanto calore serve? Il calore specifico del vetro è $840\u{J/(kg*K)}$.
+hUsa la legge fondamentale della termologia, $Q=mc\,\Delta T$.
+a$Q=3.07\e{3}\u{J}$
+s$$\Delta T = 95.0-22.0 = 73.0\u{K}
+s$$Q = 0.0500\cdot 840\cdot 73.0 = 3.07\e{3}\u{J}
+c.05*840*73 ~ 3.07e3
+#O.15.3.fs-id1169737820977
+qA ogni ciclo una macchina termica compie $10.0\u{kJ}$ di lavoro e cede $8.50\u{kJ}$ di calore all'ambiente. Quanto calore assorbe, e qual è il suo rendimento?
+hIn un ciclo l'energia interna non cambia: il calore assorbito è lavoro più calore ceduto.
+a$Q=18.5\u{kJ}$, rendimento $54.1$%
+s$$Q_c = L+Q_f = 10.0+8.50 = 18.5\u{kJ}
+s$$\eta = \frac{L}{Q_c} = \frac{10.0}{18.5} = 0.541
+c10+8.5 ~ 18.5
+c10/18.5 ~ 0.541
+#N.12.2
+qUn gas assorbe $800\u{J}$ di calore, mentre l'ambiente compie su di esso un lavoro di $200\u{J}$. Di quanto varia l'energia interna del gas?
+hNel primo principio $\Delta U=Q-L$, dove $L$ è il lavoro fatto dal gas. Che segno ha qui?
+a$\Delta U=1000\u{J}$
+sIl lavoro è fatto sul gas, quindi il lavoro del gas è negativo: $L=-200\u{J}$.
+s$$\Delta U = Q-L = 800-(-200) = 1000\u{J}
+c800+200 ~ 1000
+#N.4.4
+qQual è l'angolo limite per la luce che passa dal vetro, con $n=1.50$, all'aria?
+hAll'angolo limite il raggio rifratto forma $90°$ con la normale.
+a$\alpha=41.8°$
+sDalla legge di Snell, con angolo di rifrazione $90°$:
+s$$1.50\sin\alpha = 1
+s$$\sin\alpha = 0.667
+s$$\alpha = 41.8°
+sOltre questo angolo la luce è riflessa totalmente.
+casind(1/1.5) ~ 41.8
+#O.25.6.fs-id2999113
+qPer bruciare un foglio con la luce del Sole si usano degli occhiali da lettura da $2.25$ diottrie. A quale distanza dalle lenti va tenuto il foglio?
+hI raggi del Sole arrivano paralleli e si concentrano nel fuoco.
+a$f=0.444\u{m}$
+sIl potere diottrico è l'inverso della distanza focale in metri:
+s$$f = \frac{1}{2.25} = 0.444\u{m}
+c1/2.25 ~ 0.444
+#N.11.4
+qQuanto deve essere lungo un pendolo semplice perché un'oscillazione completa duri $2.0\u{s}$?
+hRicava la lunghezza da $T=2\pi\sqrt{\frac{L}{g}}$.
+a$L=0.99\u{m}$
+s$$L = \frac{gT^2}{4\pi^2} = \frac{9.81\cdot 4.0}{39.5} = 0.99\u{m}
+cg*4/(4*pi**2) ~ 0.99
+#O.16.2.fs-id2421181
+qUno pneumatico ha un intaglio nel battistrada ogni $2.00\u{cm}$, e ogni intaglio produce una vibrazione. Quale frequenza ha il suono se l'auto va a $30.0\u{m/s}$?
+hQuanti intagli toccano la strada in un secondo?
+a$f=1.50\e{3}\u{Hz}$
+sIn un secondo la ruota percorre $30.0\u{m}$, con un intaglio ogni $0.0200\u{m}$:
+s$$f = \frac{30.0}{0.0200} = 1.50\e{3}\u{Hz}
+c30/.02 ~ 1.50e3
+#0.1
+qUna rotaia di acciaio è lunga $25\u{m}$ a $10\u{°C}$. Di quanto si allunga quando la temperatura arriva a $45\u{°C}$? Il coefficiente di dilatazione lineare è $1.2\e{-5}\u{K^-1}$.
+hLa dilatazione lineare è $\Delta L=L_0\,\alpha\,\Delta T$.
+a$\Delta L=1.1\u{cm}$
+s$$\Delta T = 45-10 = 35\u{K}
+s$$\Delta L = 25\cdot 1.2\e{-5}\cdot 35 = 0.0105\u{m}
+sSono circa $1.1\u{cm}$.
+c25*1.2e-5*35 ~ 0.0105
+#0.2
+qUn gas perfetto occupa $3.0\u{L}$ alla pressione di $1.0\e{5}\u{Pa}$. Viene compresso a temperatura costante fino a $1.2\u{L}$. Quanto vale la nuova pressione?
+hA temperatura costante vale la legge di Boyle: $pV$ non cambia.
+a$p=2.5\e{5}\u{Pa}$
+s$$p_2 = p_1\frac{V_1}{V_2} = 1.0\e{5}\cdot\frac{3.0}{1.2} = 2.5\e{5}\u{Pa}
+c1e5*3/1.2 ~ 2.5e5
+#O.14.3.eip-id1169190623482
+qUn sacchetto di ghiaccio da $3.50\u{kg}$, a $0\u{°C}$, si scioglie tutto in un giorno dentro una borsa frigo. Quale potenza media entra nel ghiaccio? Il calore latente di fusione è $334\u{kJ/kg}$.
+hIl calore per la fusione è $Q=mL_f$. Dividilo per il tempo.
+a$P=13.5\u{W}$
+s$$Q = 3.50\cdot 334000 = 1.17\e{6}\u{J}
+s$$P = \frac{Q}{t} = \frac{1.17\e{6}}{86400} = 13.5\u{W}
+c3.5*334000 ~ 1.17e6
+c3.5*334000/86400 ~ 13.5
+@onde medio
+#N.12.1
+qIn un calorimetro si mescolano $0.50\u{kg}$ di acqua a $60\u{°C}$ e $0.30\u{kg}$ di acqua a $15\u{°C}$. Qual è la temperatura di equilibrio?
+hIl calore ceduto dall'acqua calda è uguale a quello assorbito dalla fredda. Il calore specifico si semplifica.
+a$T=43\u{°C}$
+s$$0.50(60-T) = 0.30(T-15)
+sLa temperatura finale è la media pesata con le masse:
+s$$T = \frac{0.50\cdot 60+0.30\cdot 15}{0.80} = 43\u{°C}
+c(30+4.5)/.8 ~ 43
+#O.13.3.fs-id2682279
+qLa pressione relativa degli pneumatici di un'auto è $2.50\e{5}\u{Pa}$ a $35.0\u{°C}$. Quanto diventa in Alaska, a $-40.0\u{°C}$? Il volume non cambia, e la pressione atmosferica è $1.01\e{5}\u{Pa}$.
+hLa legge di Gay-Lussac vale per la pressione assoluta e la temperatura in kelvin.
+a$p=1.65\e{5}\u{Pa}$ (relativa)
+sLa pressione assoluta iniziale è $3.51\e{5}\u{Pa}$, e le temperature sono $308$ e $233\u{K}$.
+s$$p_2 = 3.51\e{5}\cdot\frac{233}{308} = 2.66\e{5}\u{Pa}
+sTogliendo la pressione atmosferica resta $1.65\e{5}\u{Pa}$.
+c3.51e5*233/308 ~ 2.66e5
+c3.51e5*233/308-1.01e5 ~ 1.65e5
+#N.11.2
+qUn corpo di $0.50\u{kg}$ è attaccato a una molla con $k=50\u{N/m}$ e oscilla con ampiezza $10\u{cm}$. Trova il periodo e la velocità massima.
+hLa pulsazione è $\omega=\sqrt{\frac{k}{m}}$, e la velocità massima è $\omega A$.
+a$T=0.63\u{s}$, $v=1.0\u{m/s}$
+s$$\omega = \sqrt{\frac{50}{0.50}} = 10\u{rad/s}
+s$$T = \frac{2\pi}{\omega} = 0.63\u{s}
+s$$v = \omega A = 10\cdot 0.10 = 1.0\u{m/s}
+c2*pi/10 ~ 0.63
+csqrt(50/.5)*.1 ~ 1.0
+#N.11.7
+qUna corda di chitarra ha massa $4.0\u{g}$ e lunghezza $65\u{cm}$, ed è tesa con una forza di $82\u{N}$. Trova la velocità delle onde sulla corda e la frequenza fondamentale.
+hLa velocità è $v=\sqrt{\frac{F}{\mu}}$, con $\mu$ massa per unità di lunghezza. Nel modo fondamentale $\lambda=2L$.
+a$v=115\u{m/s}$, $f=89\u{Hz}$
+s$$\mu = \frac{0.0040}{0.65} = 6.15\e{-3}\u{kg/m}
+s$$v = \sqrt{\frac{82}{6.15\e{-3}}} = 115\u{m/s}
+s$$f = \frac{v}{2L} = \frac{115}{1.30} = 89\u{Hz}
+c.004/.65 ~ 6.15e-3
+csqrt(82*.65/.004) ~ 115
+csqrt(82*.65/.004)/1.3 ~ 89
+#O.17.4.fs-id3285716
+qUn'ambulanza si avvicina a $110\u{km/h}$ con una sirena da $800\u{Hz}$. Il suono viaggia a $345\u{m/s}$. Quale frequenza sente una persona ferma prima e dopo il passaggio dell'ambulanza?
+hÈ l'effetto Doppler con sorgente in moto: $f'=f\frac{v}{v\mp v_s}$.
+aPrima $878\u{Hz}$, dopo $735\u{Hz}$
+sLa velocità della sorgente è $v_s=\frac{110}{3.6}=30.6\u{m/s}$. In avvicinamento:
+s$$f' = 800\cdot\frac{345}{345-30.6} = 878\u{Hz}
+sIn allontanamento:
+s$$f' = 800\cdot\frac{345}{345+30.6} = 735\u{Hz}
+c110/3.6 ~ 30.6
+c800*345/(345-110/3.6) ~ 878
+c800*345/(345+110/3.6) ~ 735
+#N.4.7
+qUna lente convergente ha distanza focale $15\u{cm}$. Un oggetto è a $20\u{cm}$ dalla lente. Dove si forma l'immagine, e com'è?
+hUsa l'equazione delle lenti sottili, $\frac{1}{p}+\frac{1}{q}=\frac{1}{f}$.
+aA $60\u{cm}$ dall'altra parte: reale, capovolta e ingrandita $3$ volte
+s$$\frac{1}{q} = \frac{1}{15}-\frac{1}{20} = \frac{1}{60}
+s$$q = 60\u{cm}
+sL'ingrandimento è
+s$$G = -\frac{q}{p} = -\frac{60}{20} = -3
+sIl segno meno indica che l'immagine è capovolta. Poiché $q$ è positivo, è reale.
+c1/(1/15-1/20) ~ 60
+#N.4.8
+qUna lente divergente ha potere $-2.5$ diottrie. Un oggetto è a $20\u{cm}$ dalla lente. Trova la posizione dell'immagine e l'ingrandimento.
+hLa distanza focale è negativa. L'equazione delle lenti è sempre $\frac{1}{p}+\frac{1}{q}=\frac{1}{f}$.
+a$q=-13\u{cm}$, $G=0.67$: virtuale, diritta e rimpicciolita
+s$$f = \frac{1}{-2.5} = -0.40\u{m} = -40\u{cm}
+s$$\frac{1}{q} = -\frac{1}{40}-\frac{1}{20} = -\frac{3}{40}
+s$$q = -13\u{cm}
+s$$G = -\frac{q}{p} = \frac{13.3}{20} = 0.67
+c40/3 ~ 13
+c40/3/20 ~ 0.67
+#O.17.3.fs-id3028387
+qUn suono ha livello $90.0\u{dB}$. Quale livello ha un suono con intensità doppia? E uno con intensità cinque volte minore?
+hSe l'intensità è moltiplicata per un fattore $k$, il livello cambia di $10\log k$ decibel.
+a$93.0\u{dB}$ e $83.0\u{dB}$
+sIntensità doppia:
+s$$90.0+10\log 2 = 90.0+3.0 = 93.0\u{dB}
+sIntensità ridotta a un quinto:
+s$$90.0+10\log\frac{1}{5} = 90.0-7.0 = 83.0\u{dB}
+c90+10*log10(2) ~ 93.0
+c90-10*log10(5) ~ 83.0
+#O.17.5.fs-id2437914
+qUna canna d'organo chiusa a un estremo deve produrre una nota fondamentale di $256\u{Hz}$. La velocità del suono è $342\u{m/s}$. Quanto deve essere lunga? Quale frequenza ha l'armonica successiva?
+hNel modo fondamentale la canna chiusa contiene un quarto di lunghezza d'onda. Ci sono solo armoniche dispari.
+a$L=0.334\u{m}$, $768\u{Hz}$
+s$$\lambda = \frac{342}{256} = 1.336\u{m}
+s$$L = \frac{\lambda}{4} = 0.334\u{m}
+sL'armonica successiva è la terza:
+s$$3\cdot 256 = 768\u{Hz}
+c342/256/4 ~ 0.334
+c3*256 ~ 768
+#N.12.7
+qUna macchina di Carnot lavora tra $800\u{K}$ e $320\u{K}$ e produce $500\u{J}$ di lavoro per ciclo. Quanto calore assorbe e quanto ne cede?
+hPrima trova il rendimento, $\eta=1-\frac{T_f}{T_c}$.
+aAssorbe $833\u{J}$ e cede $333\u{J}$
+s$$\eta = 1-\frac{320}{800} = 0.60
+s$$Q_c = \frac{L}{\eta} = \frac{500}{0.60} = 833\u{J}
+s$$Q_f = Q_c-L = 333\u{J}
+c500/.6 ~ 833
+c500/.6-500 ~ 333
+#O.27.4.fs-id1169738090029
+qUn reticolo di diffrazione ha $2000$ righe al centimetro. A quale angolo si trova il massimo del primo ordine per una luce verde di $520\u{nm}$?
+hI massimi soddisfano $d\sin\theta=m\lambda$, dove $d$ è la distanza tra due righe.
+a$\theta=5.97°$
+s$$d = \frac{0.01}{2000} = 5.00\e{-6}\u{m}
+s$$\sin\theta = \frac{520\e{-9}}{5.00\e{-6}} = 0.104
+s$$\theta = 5.97°
+casind(520e-9/5e-6) ~ 5.97
+#N.18.4
+qLuce non polarizzata attraversa due polarizzatori con gli assi a $45°$ tra loro. Quale frazione dell'intensità iniziale passa?
+hIl primo polarizzatore lascia passare metà dell'intensità. Per il secondo usa la legge di Malus.
+aUn quarto, cioè $25$%
+sDopo il primo: $I_1=\frac{I_0}{2}$. Dopo il secondo:
+s$$I_2 = I_1\cos^2 45° = \frac{I_0}{2}\cdot\frac{1}{2} = \frac{I_0}{4}
+c100*cosd(45)**2/2 ~ 25
+#N.20.4
+qQual è la velocità quadratica media delle molecole di ossigeno $\text{O}_2$ a $27\u{°C}$? La massa molare è $32.0\u{g/mol}$.
+hVale $v=\sqrt{\frac{3RT}{M}}$, con $M$ in chilogrammi per mole e $T$ in kelvin.
+a$v=483\u{m/s}$
+s$$v = \sqrt{\frac{3\cdot 8.31\cdot 300}{0.0320}} = 483\u{m/s}
+sÈ maggiore della velocità del suono nell'aria, circa $343\u{m/s}$.
+csqrt(3*R*300/.032) ~ 483
+#0.22
+qUna corda di violino lunga $33\u{cm}$ emette come nota fondamentale un la di $440\u{Hz}$. A quale distanza dall'estremo fisso bisogna premere il dito per ottenere un si di $494\u{Hz}$, facendo vibrare la parte restante?
+hLa tensione non cambia, quindi non cambia la velocità delle onde. La frequenza fondamentale è $\frac{v}{2L}$.
+aA $3.6\u{cm}$ dall'estremo
+sIl prodotto $fL$ resta costante. La parte che vibra è lunga
+s$$L' = 33\cdot\frac{440}{494} = 29.4\u{cm}
+sIl dito va messo a
+s$$33-29.4 = 3.6\u{cm}
+c33*440/494 ~ 29.4
+c33-33*440/494 ~ 3.6
+@onde difficile
+#O.14.3.fs-id3085487
+qUn cubetto di ghiaccio di $50.0\u{g}$ a $-30.0\u{°C}$ viene messo in $400\u{g}$ di acqua a $35.0\u{°C}$, in un recipiente isolato. Qual è la temperatura finale? Usa $c_g=2090$ e $c_a=4186\u{J/(kg*K)}$, $L_f=334\u{kJ/kg}$.
+hIl ghiaccio si scalda, si scioglie, e poi l'acqua di fusione si scalda. Il calore viene tutto dall'acqua.
+a$T=20.6\u{°C}$
+sPer portare il ghiaccio ad acqua a $0\u{°C}$ servono
+s$$Q = 0.0500(2090\cdot 30.0+334000) = 1.98\e{4}\u{J}
+sL'acqua potrebbe cederne di più raffreddandosi fino a zero, quindi il ghiaccio si scioglie tutto. Bilancio:
+s$$0.400c_a(35.0-T) = Q+0.0500c_aT
+s$$T = \frac{0.400\cdot 4186\cdot 35.0-Q}{0.450\cdot 4186}
+s$$T = 20.6\u{°C}
+c.05*(2090*30+334000) ~ 1.98e4
+c(.4*4186*35-.05*(2090*30+334000))/(.45*4186) ~ 20.6
+#N.12.4
+qUn gas perfetto monoatomico si espande adiabaticamente da $1.0\u{L}$ a $2.0\u{L}$. La pressione iniziale è $2.0\e{5}\u{Pa}$. Trova la pressione finale e il lavoro fatto dal gas.
+hNell'adiabatica reversibile $pV^\gamma$ è costante, con $\gamma=\frac{5}{3}$. Il lavoro è $L=-\Delta U$, con $U=\frac{3}{2}pV$.
+a$p=6.3\e{4}\u{Pa}$, $L=111\u{J}$
+s$$p_2 = p_1\left(\frac{V_1}{V_2}\right)^{5/3} = \frac{2.0\e{5}}{3.17} = 6.3\e{4}\u{Pa}
+sSenza scambi di calore il lavoro viene dall'energia interna:
+s$$L = \frac{3}{2}(p_1V_1-p_2V_2)
+s$$L = \frac{3}{2}(200-126) = 111\u{J}
+c2**(5/3) ~ 3.17
+c2e5/2**(5/3) ~ 6.3e4
+c1.5*(200-400/2**(5/3)) ~ 111
+#N.12.3
+qUn gas perfetto a $300\u{K}$ si espande a temperatura costante da $2.0\u{L}$ a $6.0\u{L}$, partendo da $1.0\e{5}\u{Pa}$. Trova il lavoro fatto dal gas, il calore assorbito e la variazione di entropia.
+hNell'isoterma $L=nRT\ln\frac{V_2}{V_1}$, con $nRT=p_1V_1$. L'energia interna non cambia.
+a$L=Q=220\u{J}$, $\Delta S=0.73\u{J/K}$
+s$$nRT = p_1V_1 = 1.0\e{5}\cdot 2.0\e{-3} = 200\u{J}
+s$$L = 200\ln 3 = 220\u{J}
+sPoiché $\Delta U=0$, il calore assorbito è uguale al lavoro.
+s$$\Delta S = \frac{Q}{T} = \frac{220}{300} = 0.73\u{J/K}
+c200*log(3) ~ 220
+c200*log(3)/300 ~ 0.73
+#N.4.3
+qUn raggio di luce entra in una lastra di vetro con $n=1.50$ e spessore $4.0\u{cm}$, con angolo di incidenza $55°$. Trova l'angolo di rifrazione e di quanto si sposta lateralmente il raggio che esce, parallelo a quello iniziale.
+hNel vetro il raggio percorre $\frac{d}{\cos r}$. Lo spostamento è questo tratto per $\sin(i-r)$.
+a$r=33.1°$, spostamento $1.78\u{cm}$
+s$$\sin r = \frac{\sin 55°}{1.50} = 0.546
+s$$r = 33.1°
+sIl tratto percorso nel vetro è
+s$$\frac{4.0}{\cos 33.1°} = 4.77\u{cm}
+s$$s = 4.77\sin(55°-33.1°) = 1.78\u{cm}
+casind(sind(55)/1.5) ~ 33.1
+c4/cosd(asind(sind(55)/1.5)) ~ 4.77
+c4/cosd(asind(sind(55)/1.5))*sind(55-asind(sind(55)/1.5)) ~ 1.78
+#N.4.5
+qUna fibra ottica ha un nucleo con $n_1=1.52$ e un mantello con $n_2=1.48$. Trova l'angolo limite tra nucleo e mantello, e il massimo angolo con cui la luce può entrare dall'aria e restare nella fibra.
+hAll'ingresso il raggio si rifrange con angolo $r$. Sulla parete arriva con angolo $90°-r$.
+aAngolo limite $76.8°$, angolo massimo $20.3°$
+s$$\sin\alpha = \frac{1.48}{1.52} = 0.974
+s$$\alpha = 76.8°
+sServe $90°-r\geq 76.8°$, quindi al massimo $r=13.2°$. All'ingresso:
+s$$\sin i = 1.52\sin 13.2° = 0.347
+s$$i = 20.3°
+casind(1.48/1.52) ~ 76.8
+casind(sqrt(1.52**2-1.48**2)) ~ 20.3
+c90-asind(1.48/1.52) ~ 13.2
+#O.17.4.fs-id3004322
+qUn treno si avvicina a un passaggio a livello suonando un fischio da $200\u{Hz}$. Chi aspetta lì sente $208\u{Hz}$. Il suono viaggia a $335\u{m/s}$. A quale velocità va il treno? Quale frequenza si sente quando si allontana?
+hScrivi la formula dell'effetto Doppler per la sorgente che si avvicina e ricava $v_s$.
+a$v_s=12.9\u{m/s}$, $f=193\u{Hz}$
+sDa $208=200\cdot\frac{335}{335-v_s}$:
+s$$335-v_s = \frac{200}{208}\cdot 335 = 322.1\u{m/s}
+s$$v_s = 12.9\u{m/s}
+sIn allontanamento:
+s$$f = 200\cdot\frac{335}{335+12.9} = 193\u{Hz}
+c335*(1-200/208) ~ 12.9
+c200*335/(335+335*(1-200/208)) ~ 193
+#O.27.4.fs-id1169737728088
+qUn reticolo di diffrazione dà per una certa luce il massimo del primo ordine a $20.0°$. A quale angolo si trova il secondo ordine? Esiste il terzo?
+hIl rapporto $\frac{\lambda}{d}$ è lo stesso per tutti gli ordini, e il seno non può superare $1$.
+aSecondo ordine a $43.2°$; il terzo non esiste
+sDal primo ordine: $\frac{\lambda}{d}=\sin 20.0°=0.342$. Per il secondo:
+s$$\sin\theta_2 = 2\cdot 0.342 = 0.684
+s$$\theta_2 = 43.2°
+sPer il terzo servirebbe $\sin\theta_3=1.03$, che è impossibile.
+casind(2*sind(20)) ~ 43.2
+c3*sind(20) ~ 1.03
+#O.27.7.fs-id1169738077420
+qUna macchia d'olio con $n=1.40$ galleggia sull'acqua, che ha $n=1.33$. Vista dall'alto appare blu, a $470\u{nm}$. Qual è il suo spessore minimo?
+hSolo la riflessione sulla prima superficie, tra aria e olio, inverte la fase. Che differenza di cammino serve per rinforzare la luce?
+a$s=83.9\u{nm}$
+sNella prima riflessione l'onda si inverte, nella seconda no. L'interferenza è costruttiva se il cammino in più, $2s$, è mezza lunghezza d'onda nell'olio:
+s$$2s = \frac{\lambda}{2n}
+s$$s = \frac{\lambda}{4n} = \frac{470}{4\cdot 1.40} = 83.9\u{nm}
+c470/4/1.4 ~ 83.9
+#N.12.6
+qUn blocco di rame di $2.0\u{kg}$ a $350\u{K}$ viene immerso in un lago a $290\u{K}$. Il calore specifico del rame è $385\u{J/(kg*K)}$. Di quanto aumenta l'entropia dell'universo?
+hPer il rame la temperatura cambia: $\Delta S=mc\ln\frac{T_2}{T_1}$. Il lago riceve calore a temperatura costante.
+a$\Delta S=14.5\u{J/K}$
+sIl rame si raffredda:
+s$$\Delta S_r = 770\ln\frac{290}{350} = -144.8\u{J/K}
+sIl lago riceve $Q=770\cdot 60=46200\u{J}$:
+s$$\Delta S_l = \frac{46200}{290} = 159.3\u{J/K}
+sLa somma è positiva, come vuole il secondo principio:
+s$$\Delta S = 159.3-144.8 = 14.5\u{J/K}
+c770*log(350/290) ~ 144.8
+c46200/290 ~ 159.3
+c46200/290-770*log(350/290) ~ 14.5
+#0.3
+qUna mole di gas perfetto monoatomico è a $300\u{K}$. Il gas viene scaldato a volume costante finché la pressione raddoppia, poi si espande a pressione costante finché il volume raddoppia. Trova la temperatura finale e il calore totale assorbito.
+hUsa $c_V=\frac{3}{2}R$ nella prima trasformazione e $c_p=\frac{5}{2}R$ nella seconda.
+a$T=1200\u{K}$, $Q=16.2\u{kJ}$
+sA volume costante la temperatura raddoppia, da $300$ a $600\u{K}$:
+s$$Q_1 = \frac{3}{2}R\cdot 300 = 3740\u{J}
+sA pressione costante raddoppia ancora, da $600$ a $1200\u{K}$:
+s$$Q_2 = \frac{5}{2}R\cdot 600 = 12465\u{J}
+s$$Q = Q_1+Q_2 = 16.2\u{kJ}
+c1.5*R*300 ~ 3740
+c2.5*R*600 ~ 12465
+c(1.5*R*300+2.5*R*600)/1000 ~ 16.2
+#0.4
+qUn'onda su una corda ha equazione $y=0.030\sin(5.0x-40t)$, con $x$ e $y$ in metri e $t$ in secondi. Trova la velocità dell'onda e la massima velocità di un punto della corda.
+hConfronta con $y=A\sin(kx-\omega t)$. Le due velocità richieste sono cose diverse.
+aOnda: $8.0\u{m/s}$; punto della corda: $1.2\u{m/s}$
+sSi legge $k=5.0\u{rad/m}$ e $\omega=40\u{rad/s}$. L'onda avanza a
+s$$v = \frac{\omega}{k} = \frac{40}{5.0} = 8.0\u{m/s}
+sOgni punto si muove di moto armonico in direzione trasversale:
+s$$v_{max} = \omega A = 40\cdot 0.030 = 1.2\u{m/s}
+c40/5 ~ 8.0
+c40*.03 ~ 1.2
+#0.5
+qDue fenditure distanti $0.25\u{mm}$ sono illuminate da una luce rossa di $650\u{nm}$. Lo schermo è a $1.8\u{m}$. Quanto distano due frange luminose vicine? Quanto disterebbero se tutto fosse immerso in acqua, con $n=1.33$?
+hPer angoli piccoli la distanza tra le frange è $\Delta y=\frac{\lambda D}{d}$. In acqua cambia la lunghezza d'onda.
+a$4.7\u{mm}$ in aria e $3.5\u{mm}$ in acqua
+s$$\Delta y = \frac{650\e{-9}\cdot 1.8}{0.25\e{-3}} = 4.7\e{-3}\u{m} = 4.7\u{mm}
+sIn acqua la lunghezza d'onda diventa $\frac{\lambda}{n}$, e così anche la distanza:
+s$$\frac{4.68}{1.33} = 3.5\u{mm}
+c650e-9*1.8/.25e-3 ~ 4.7e-3
+c650e-6*1.8/.25e-3/1.33 ~ 3.5
+#0.6
+qUn frigorifero ideale di Carnot tiene l'interno a $-3\u{°C}$ in una cucina a $27\u{°C}$. Quanto lavoro serve per trasformare in ghiaccio a $0\u{°C}$ mezzo chilogrammo di acqua a $20\u{°C}$? Usa $c_a=4186\u{J/(kg*K)}$ e $L_f=334\u{kJ/kg}$.
+hTrova il calore da togliere all'acqua, poi il coefficiente di prestazione $\frac{T_f}{T_c-T_f}$.
+a$L=23.2\u{kJ}$
+sBisogna raffreddare l'acqua e poi solidificarla:
+s$$Q = 0.50(4186\cdot 20+334000) = 2.09\e{5}\u{J}
+sCon $T_f=270\u{K}$ e $T_c=300\u{K}$ il coefficiente è
+s$$\frac{270}{300-270} = 9.0
+s$$L = \frac{Q}{9.0} = 2.32\e{4}\u{J} = 23.2\u{kJ}
+c.5*(4186*20+334000) ~ 2.09e5
+c.5*(4186*20+334000)/9 ~ 2.32e4
+c.5*(4186*20+334000)/9000 ~ 23.2
+#0.7
+qUn altoparlante emette allo stesso modo in tutte le direzioni con potenza sonora $2.0\u{W}$. Quale livello sonoro si misura a $10\u{m}$? A quale distanza il livello scende a $60\u{dB}$? La soglia di udibilità è $10^{-12}\u{W/m^2}$.
+hL'intensità è la potenza divisa per la superficie della sfera. Il livello è $10\log\frac{I}{I_0}$.
+a$92\u{dB}$; $r=4.0\e{2}\u{m}$
+s$$I = \frac{2.0}{4\pi\cdot 10^2} = 1.6\e{-3}\u{W/m^2}
+s$$10\log\frac{1.6\e{-3}}{10^{-12}} = 92\u{dB}
+sA $60\u{dB}$ l'intensità è $10^{-6}\u{W/m^2}$:
+s$$r = \sqrt{\frac{2.0}{4\pi\cdot 10^{-6}}} = 4.0\e{2}\u{m}
+c2/(4*pi*100) ~ 1.6e-3
+c10*log10(2/(4*pi*100)/1e-12) ~ 92
+csqrt(2/(4*pi*1e-6)) ~ 4.0e2

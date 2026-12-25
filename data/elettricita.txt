@@ -1,0 +1,409 @@
+@elettricita facile
+#O.20.2.fs-id2314598
+qUna lampadina è percorsa da $1.25\u{A}$ quando è collegata a $4.00\u{V}$. Quanto vale la sua resistenza? Se resta uguale, quale corrente passa a $7.00\u{V}$?
+hUsa la prima legge di Ohm, $V=RI$.
+a$R=3.20\u{Ω}$, $I=2.19\u{A}$
+s$$R = \frac{V}{I} = \frac{4.00}{1.25} = 3.20\u{Ω}
+s$$I = \frac{7.00}{3.20} = 2.19\u{A}
+c4/1.25 ~ 3.20
+c7/3.2 ~ 2.19
+#N.15.1
+qIn un filo passa una corrente costante di $2.0\u{A}$ per un minuto. Quanta carica attraversa una sezione del filo, e quanti elettroni sono?
+hLa corrente è carica diviso tempo. Ogni elettrone porta $1.60\e{-19}\u{C}$.
+a$q=120\u{C}$, $7.5\e{20}$ elettroni
+s$$q = I\,\Delta t = 2.0\cdot 60 = 120\u{C}
+s$$N = \frac{q}{e} = \frac{120}{1.60\e{-19}} = 7.5\e{20}
+c2*60 ~ 120
+c120/e ~ 7.5e20
+#N.15.6
+qUno scaldabagno elettrico ha potenza $2000\u{W}$ a $230\u{V}$. Quale corrente assorbe, e quale resistenza ha?
+hUsa $P=VI$ e poi la legge di Ohm.
+a$I=8.70\u{A}$, $R=26.4\u{Ω}$
+s$$I = \frac{P}{V} = \frac{2000}{230} = 8.70\u{A}
+s$$R = \frac{V}{I} = \frac{230}{8.70} = 26.4\u{Ω}
+c2000/230 ~ 8.70
+c230**2/2000 ~ 26.4
+#O.21.1.fs-id1599495
+qSi hanno dieci resistori uguali da $275\u{Ω}$. Quale resistenza si ottiene collegandoli tutti in serie? E tutti in parallelo?
+hIn serie le resistenze si sommano, in parallelo si sommano i loro inversi.
+a$2.75\u{kΩ}$ in serie, $27.5\u{Ω}$ in parallelo
+sIn serie:
+s$$R = 10\cdot 275 = 2750\u{Ω} = 2.75\u{kΩ}
+sIn parallelo, con resistenze uguali, si divide per il loro numero:
+s$$R = \frac{275}{10} = 27.5\u{Ω}
+c10*275 ~ 2750
+c275/10 ~ 27.5
+#O.19.5.fs-id1338876
+qQuanta carica si accumula in un condensatore da $180\u{µF}$ collegato a $120\u{V}$?
+hLa capacità è $C=\frac{Q}{V}$.
+a$Q=21.6\u{mC}$
+s$$Q = CV = 180\e{-6}\cdot 120 = 0.0216\u{C} = 21.6\u{mC}
+c180e-6*120 ~ 0.0216
+#O.18.4.fs-id2989956
+qUn campo elettrico di $250\u{N/C}$ è diretto verso est. Quale forza esercita su una carica di $+3.50\u{µC}$? E su una carica di $-3.50\u{µC}$?
+hLa forza è $F=qE$. Il segno della carica decide il verso.
+a$8.75\e{-4}\u{N}$: verso est la prima, verso ovest la seconda
+s$$F = qE = 3.50\e{-6}\cdot 250 = 8.75\e{-4}\u{N}
+sSulla carica positiva la forza ha il verso del campo, su quella negativa il verso opposto.
+c3.5e-6*250 ~ 8.75e-4
+#O.18.3.fs-id1411839
+qDue cariche puntiformi vengono avvicinate, e la forza tra loro diventa $25$ volte più grande. Di quante volte si è ridotta la distanza?
+hLa forza di Coulomb dipende dall'inverso del quadrato della distanza.
+aDi $5$ volte
+sLe cariche non cambiano, quindi
+s$$\frac{F_2}{F_1} = \left(\frac{r_1}{r_2}\right)^2 = 25
+s$$\frac{r_1}{r_2} = \sqrt{25} = 5
+csqrt(25) ~ 5
+#N.16.6
+qUna carica di $2.0\u{µC}$ si muove a $500\u{m/s}$ perpendicolarmente a un campo magnetico di $0.40\u{T}$. Quale forza subisce?
+hÈ la forza di Lorentz, $F=qvB$ quando velocità e campo sono perpendicolari.
+a$F=4.0\e{-4}\u{N}$
+s$$F = 2.0\e{-6}\cdot 500\cdot 0.40 = 4.0\e{-4}\u{N}
+sLa forza è perpendicolare sia alla velocità sia al campo.
+c2e-6*500*.4 ~ 4.0e-4
+#N.17.2
+qUna sbarra metallica lunga $50\u{cm}$ si muove a $5.0\u{m/s}$ in un campo magnetico di $0.10\u{T}$. Sbarra, velocità e campo sono perpendicolari tra loro. Quale forza elettromotrice si crea ai suoi capi?
+hPer una sbarra in moto la forza elettromotrice è $BLv$.
+a$0.25\u{V}$
+s$$fem = BLv = 0.10\cdot 0.50\cdot 5.0 = 0.25\u{V}
+c.1*.5*5 ~ 0.25
+#N.17.5
+qIl primario di un trasformatore ideale ha $2000$ spire ed è collegato a $230\u{V}$. Quante spire deve avere il secondario per fornire $23\u{V}$?
+hNel trasformatore ideale le tensioni stanno tra loro come i numeri di spire.
+a$200$ spire
+s$$\frac{V_2}{V_1} = \frac{N_2}{N_1}
+s$$N_2 = 2000\cdot\frac{23}{230} = 200
+c2000*23/230 ~ 200
+#N.16.1
+qUn filo rettilineo molto lungo è percorso da $2.0\u{A}$. A quale distanza il suo campo magnetico vale $1.0\e{-5}\u{T}$?
+hLa legge di Biot-Savart dà $B=\frac{\mu_0I}{2\pi r}$, con $\mu_0=4\pi\e{-7}\u{T*m/A}$.
+a$r=4.0\u{cm}$
+s$$r = \frac{\mu_0I}{2\pi B} = \frac{2\e{-7}\cdot 2.0}{1.0\e{-5}} = 0.040\u{m}
+sLa distanza è di $4.0\u{cm}$.
+cmu0*2/(2*pi*1e-5) ~ 0.040
+#N.15.7
+qUn frigorifero da $150\u{W}$ è in funzione per il $30$% del tempo. Quanta energia consuma in un anno, in kilowattora? Quanto costa, a $0.25$ euro per kilowattora?
+hIn un anno ci sono $8760$ ore. Un kilowattora è un kilowatt per un'ora.
+a$394\u{kWh}$, circa $99$ euro
+s$$E = 0.150\cdot 0.30\cdot 8760 = 394\u{kWh}
+s$$394\cdot 0.25 = 98.6
+sLa spesa è di circa $99$ euro all'anno.
+c.15*.3*8760 ~ 394
+c.15*.3*8760*.25 ~ 98.6
+#O.19.7.eip-838
+qIl condensatore da $10.0\u{µF}$ di un defibrillatore è carico a $9.00\e{3}\u{V}$. Quanta energia contiene?
+hL'energia di un condensatore è $\frac{1}{2}CV^2$.
+a$E=405\u{J}$
+s$$E = \frac{1}{2}CV^2 = \frac{1}{2}\cdot 10.0\e{-6}\cdot(9.00\e{3})^2 = 405\u{J}
+c.5*10e-6*9e3**2 ~ 405
+#O.22.7.fs-id2031126
+qUn filo percorso da $30.0\u{A}$ passa tra i poli di un magnete, perpendicolare al campo. Sui $4.00\u{cm}$ di filo immersi nel campo agisce una forza di $2.16\u{N}$. Quanto vale il campo?
+hLa forza su un filo perpendicolare al campo è $F=BIL$.
+a$B=1.80\u{T}$
+s$$B = \frac{F}{IL} = \frac{2.16}{30.0\cdot 0.0400} = 1.80\u{T}
+c2.16/30/.04 ~ 1.80
+@elettricita medio
+#N.15.4
+qDue resistori da $50\u{Ω}$ e $100\u{Ω}$ sono in serie con una pila da $9.0\u{V}$. Trova la corrente e la tensione ai capi di ciascuno. Quale corrente darebbe la pila se fossero in parallelo?
+hIn serie la corrente è la stessa, in parallelo è la stessa la tensione.
+a$0.060\u{A}$, $3.0\u{V}$ e $6.0\u{V}$; in parallelo $0.27\u{A}$
+s$$I = \frac{9.0}{150} = 0.060\u{A}
+s$$V_1 = 50\cdot 0.060 = 3.0\u{V}
+s$$V_2 = 100\cdot 0.060 = 6.0\u{V}
+sIn parallelo ogni resistore ha ai capi $9.0\u{V}$:
+s$$I = \frac{9.0}{50}+\frac{9.0}{100} = 0.27\u{A}
+c9/150 ~ 0.060
+c9/50+9/100 ~ 0.27
+c50*9/150 ~ 3.0
+c100*9/150 ~ 6.0
+#N.15.8
+qUna pila da $1.5\u{V}$ con resistenza interna $0.50\u{Ω}$ alimenta un resistore da $2.5\u{Ω}$. Trova la corrente, la tensione ai capi della pila e la percentuale di potenza persa al suo interno.
+hLa resistenza interna è in serie con quella esterna.
+a$I=0.50\u{A}$, $V=1.25\u{V}$, persa il $16.7$%
+s$$I = \frac{1.5}{2.5+0.50} = 0.50\u{A}
+s$$V = RI = 2.5\cdot 0.50 = 1.25\u{V}
+sLa corrente è la stessa, quindi le potenze stanno come le resistenze:
+s$$\frac{r}{R+r} = \frac{0.50}{3.0} = 0.167
+c1.5/3 ~ 0.50
+c2.5*.5 ~ 1.25
+c.5/3 ~ 0.167
+#N.15.2
+qUn filo di alluminio lungo $100\u{m}$ ha resistenza $0.30\u{Ω}$. La resistività è $2.65\e{-8}\u{Ω*m}$. Qual è il diametro del filo?
+hUsa la seconda legge di Ohm, $R=\rho\frac{L}{S}$, e poi l'area del cerchio.
+a$d=3.4\u{mm}$
+s$$S = \frac{\rho L}{R} = \frac{2.65\e{-8}\cdot 100}{0.30} = 8.83\e{-6}\u{m^2}
+sDa $S=\frac{\pi d^2}{4}$:
+s$$d = \sqrt{\frac{4S}{\pi}} = 3.4\e{-3}\u{m} = 3.4\u{mm}
+c2.65e-8*100/.3 ~ 8.83e-6
+csqrt(4*2.65e-8*100/.3/pi) ~ 3.4e-3
+#O.20.3.fs-id2595784
+qUn filo ha resistenza $2\u{Ω}$. Viene stirato fino a triplicarne la lunghezza, senza cambiarne il volume. Quanto diventa la resistenza?
+hSe il volume non cambia e la lunghezza triplica, che cosa succede alla sezione?
+a$R=18\u{Ω}$
+sLa lunghezza è $3$ volte più grande e la sezione $3$ volte più piccola:
+s$$R' = \rho\frac{3L}{S/3} = 9\rho\frac{L}{S} = 9R
+s$$R' = 9\cdot 2 = 18\u{Ω}
+c9*2 ~ 18
+#N.14.2
+qStrofinando due sferette neutre, $10^{10}$ elettroni passano dalla prima alla seconda. Quale carica acquista ciascuna? Quale forza si esercitano a $10\u{cm}$ di distanza?
+hLa carica è il numero di elettroni per $e=1.60\e{-19}\u{C}$. Poi usa la legge di Coulomb.
+a$1.6\e{-9}\u{C}$, una positiva e una negativa; $F=2.3\e{-6}\u{N}$, attrattiva
+sLa prima perde elettroni e diventa positiva, la seconda negativa:
+s$$q = 10^{10}\cdot 1.60\e{-19} = 1.6\e{-9}\u{C}
+s$$F = k\frac{q^2}{r^2} = 8.99\e{9}\cdot\frac{(1.6\e{-9})^2}{0.10^2}
+s$$F = 2.3\e{-6}\u{N}
+c1e10*e ~ 1.6e-9
+ck*(1e10*e)**2/.01 ~ 2.3e-6
+#O.19.3.fs-id963449
+qUna carica puntiforme produce un potenziale di $-2.00\u{V}$ a $1.00\u{mm}$ di distanza. Trova la carica e il campo elettrico nello stesso punto.
+hPer una carica puntiforme $V=\frac{kq}{r}$ ed $E=\frac{k|q|}{r^2}$.
+a$q=-2.22\e{-13}\u{C}$, $E=2.00\e{3}\u{V/m}$ verso la carica
+s$$q = \frac{Vr}{k} = -\frac{2.00\cdot 1.00\e{-3}}{8.99\e{9}} = -2.22\e{-13}\u{C}
+s$$E = \frac{|V|}{r} = \frac{2.00}{1.00\e{-3}} = 2.00\e{3}\u{V/m}
+sLa carica è negativa, quindi il campo punta verso di essa.
+c2e-3/k ~ 2.22e-13
+c2/1e-3 ~ 2.00e3
+#N.14.8
+qUn elettrone è fermo in un campo elettrico uniforme di $1000\u{V/m}$. Quale accelerazione riceve? Quale velocità ha dopo $1.0\u{cm}$?
+hLa forza è $eE$. L'accelerazione è costante, quindi $v^2=2as$. La massa è $9.11\e{-31}\u{kg}$.
+a$a=1.76\e{14}\u{m/s^2}$, $v=1.9\e{6}\u{m/s}$
+s$$a = \frac{eE}{m} = \frac{1.60\e{-19}\cdot 1000}{9.11\e{-31}} = 1.76\e{14}\u{m/s^2}
+s$$v = \sqrt{2as} = \sqrt{2\cdot 1.76\e{14}\cdot 0.010}
+s$$v = 1.9\e{6}\u{m/s}
+ce*1000/me ~ 1.76e14
+csqrt(2*e*1000/me*.01) ~ 1.9e6
+#O.19.6.eip-981
+qDue condensatori da $2.00\u{µF}$ e $7.40\u{µF}$ sono collegati in serie a una batteria da $9.00\u{V}$. Trova la capacità equivalente, la carica e l'energia accumulata.
+hIn serie si sommano gli inversi delle capacità, e la carica è la stessa su entrambi.
+a$C=1.57\u{µF}$, $Q=14.2\u{µC}$, $E=63.8\u{µJ}$
+s$$C = \frac{2.00\cdot 7.40}{2.00+7.40} = 1.57\u{µF}
+s$$Q = CV = 14.2\u{µC}
+s$$E = \frac{1}{2}CV^2 = 63.8\u{µJ}
+c14.8/9.4 ~ 1.57
+c14.8/9.4*9 ~ 14.2
+c14.8/9.4*81/2 ~ 63.8
+#N.16.7
+qUn filo orizzontale lungo $50\u{cm}$ ha massa $20\u{g}$ ed è in un campo magnetico orizzontale di $0.20\u{T}$, perpendicolare al filo. Quale corrente lo fa restare sospeso?
+hLa forza magnetica deve equilibrare il peso.
+a$I=1.96\u{A}$
+s$$BIL = mg
+s$$I = \frac{mg}{BL} = \frac{0.020\cdot 9.81}{0.20\cdot 0.50} = 1.96\u{A}
+sIl verso della corrente va scelto in modo che la forza sia verso l'alto.
+c.02*g/(.2*.5) ~ 1.96
+#N.16.3
+qUn solenoide lungo $20\u{cm}$ ha $500$ spire ed è percorso da $1.5\u{A}$. Quanto vale il campo al suo interno? Quale corrente servirebbe per avere $0.010\u{T}$?
+hDentro un solenoide $B=\mu_0\frac{N}{L}I$: il campo è proporzionale alla corrente.
+a$B=4.7\e{-3}\u{T}$, $I=3.2\u{A}$
+sLe spire per metro sono $\frac{500}{0.20}=2500$:
+s$$B = 4\pi\e{-7}\cdot 2500\cdot 1.5 = 4.7\e{-3}\u{T}
+s$$I = \frac{0.010}{4\pi\e{-7}\cdot 2500} = 3.2\u{A}
+cmu0*2500*1.5 ~ 4.7e-3
+c.01/mu0/2500 ~ 3.2
+#N.17.1
+qUna bobina di $100$ spire, ciascuna di area $50\u{cm^2}$, è perpendicolare a un campo magnetico che diminuisce di $0.20\u{T}$ al secondo. Quale forza elettromotrice si induce? Quale corrente passa se la bobina ha resistenza $2.0\u{Ω}$?
+hUsa la legge di Faraday-Neumann: conta la rapidità con cui varia il flusso, spira per spira.
+a$0.10\u{V}$, $I=50\u{mA}$
+s$$fem = NS\frac{\Delta B}{\Delta t} = 100\cdot 50\e{-4}\cdot 0.20 = 0.10\u{V}
+s$$I = \frac{0.10}{2.0} = 0.050\u{A} = 50\u{mA}
+c100*50e-4*.2 ~ 0.10
+c100*50e-4*.2/2 ~ 0.050
+#O.22.5.fs-id1702844
+qUn elettrone dei raggi cosmici si muove a $7.50\e{6}\u{m/s}$ perpendicolarmente al campo magnetico terrestre, che lì vale $1.00\e{-5}\u{T}$. Qual è il raggio della sua traiettoria circolare?
+hLa forza di Lorentz fa da forza centripeta. La massa dell'elettrone è $9.11\e{-31}\u{kg}$.
+a$r=4.27\u{m}$
+sDa $evB=\frac{mv^2}{r}$:
+s$$r = \frac{mv}{eB} = \frac{9.11\e{-31}\cdot 7.50\e{6}}{1.60\e{-19}\cdot 1.00\e{-5}}
+s$$r = 4.27\u{m}
+cme*7.5e6/e/1e-5 ~ 4.27
+#O.22.10.fs-id2007732
+qUn filo lungo $2.50\u{m}$ è percorso da $1000\u{A}$. Un filo parallelo, a $5.00\u{cm}$, lo respinge con una forza di $4.00\u{N}$. Quale corrente passa nel secondo filo, e in quale verso?
+hPer due fili paralleli $\frac{F}{L}=\frac{\mu_0I_1I_2}{2\pi d}$.
+a$I_2=400\u{A}$, in verso opposto
+s$$I_2 = \frac{2\pi d\,F}{\mu_0I_1L} = \frac{0.0500\cdot 4.00}{2\e{-7}\cdot 1000\cdot 2.50}
+s$$I_2 = 400\u{A}
+sI fili si respingono, quindi le correnti hanno versi opposti.
+c.05*4/(2e-7*1000*2.5) ~ 400
+#O.20.5.fs-id2942325
+qUn forno a microonde collegato a una rete alternata da $120\u{V}$ efficaci assorbe $10.0\u{A}$ efficaci. Trova la potenza media, il valore massimo della tensione e il picco di potenza.
+hI valori massimi sono $\sqrt{2}$ volte quelli efficaci.
+a$1.20\u{kW}$, $170\u{V}$, $2.40\u{kW}$
+s$$P = VI = 120\cdot 10.0 = 1200\u{W} = 1.20\u{kW}
+s$$V_0 = 120\sqrt{2} = 170\u{V}
+sIl picco è il prodotto dei due valori massimi, quindi il doppio della media: $2.40\u{kW}$.
+c120*10 ~ 1200
+c120*sqrt(2) ~ 170
+c2*120*10/1000 ~ 2.40
+@elettricita difficile
+#O.18.3.fs-id2622925
+qDue cariche di $+5.00\u{µC}$ e $-3.00\u{µC}$ distano $0.250\u{m}$. In quale punto della retta che le unisce una terza carica non subisce forze?
+hTra le due cariche le forze hanno lo stesso verso. Il punto è all'esterno, dalla parte della carica più debole.
+aA $0.859\u{m}$ dalla carica negativa, dalla parte opposta a quella positiva
+sSia $x$ la distanza dalla carica negativa. Le forze si annullano se
+s$$\frac{5.00}{(x+0.250)^2} = \frac{3.00}{x^2}
+sCon la radice quadrata dei due membri:
+s$$\frac{x+0.250}{x} = \sqrt{\frac{5.00}{3.00}} = 1.291
+s$$x = \frac{0.250}{0.291} = 0.859\u{m}
+csqrt(5/3) ~ 1.291
+c.25/(sqrt(5/3)-1) ~ 0.859
+#N.16.5
+qUn protone con energia cinetica $1.0\u{MeV}$ entra perpendicolarmente in un campo magnetico di $1.0\u{T}$. Trova la velocità, il raggio della traiettoria e il periodo. La massa è $1.67\e{-27}\u{kg}$.
+hTrasforma l'energia in joule. Poi la forza di Lorentz fa da forza centripeta.
+a$v=1.4\e{7}\u{m/s}$, $r=14\u{cm}$, $T=6.6\e{-8}\u{s}$
+sL'energia è $1.60\e{-13}\u{J}$:
+s$$v = \sqrt{\frac{2E}{m}} = 1.4\e{7}\u{m/s}
+s$$r = \frac{mv}{eB} = 0.14\u{m}
+s$$T = \frac{2\pi m}{eB} = 6.6\e{-8}\u{s}
+sIl periodo non dipende dalla velocità.
+csqrt(2*1.6e-13/mp) ~ 1.4e7
+cmp*sqrt(2*1.6e-13/mp)/e ~ 0.14
+c2*pi*mp/e ~ 6.6e-8
+#0.8
+qUn elettrone entra a $2.0\e{7}\u{m/s}$ tra due armature orizzontali lunghe $6.0\u{cm}$, parallelo a esse. Il campo elettrico tra le armature è $1.5\e{4}\u{V/m}$. Di quanto è deviato all'uscita, e con quale angolo esce?
+hÈ come un moto parabolico: uniforme lungo le armature, accelerato nella direzione del campo.
+a$y=1.2\u{cm}$, $\theta=22°$
+s$$t = \frac{0.060}{2.0\e{7}} = 3.0\e{-9}\u{s}
+s$$a = \frac{eE}{m} = 2.63\e{15}\u{m/s^2}
+s$$y = \frac{1}{2}at^2 = 0.012\u{m}
+sLa velocità trasversale finale è $v_y=at=7.9\e{6}\u{m/s}$:
+s$$\tan\theta = \frac{7.9\e{6}}{2.0\e{7}} = 0.395
+s$$\theta = 22°
+ce*1.5e4/me ~ 2.63e15
+c.5*e*1.5e4/me*9e-18 ~ 0.012
+ce*1.5e4/me*3e-9 ~ 7.9e6
+catand(e*1.5e4/me*3e-9/2e7) ~ 22
+#0.9
+qUna batteria da $12\u{V}$ alimenta un resistore da $4.0\u{Ω}$ in serie con il parallelo di altri due, da $6.0\u{Ω}$ e $12\u{Ω}$. Trova la corrente in ciascun resistore e la potenza dissipata da quello da $6.0\u{Ω}$.
+hRiduci il parallelo a una sola resistenza, trova la corrente totale, poi torna indietro.
+a$1.5\u{A}$ nel primo, $1.0\u{A}$ e $0.50\u{A}$ negli altri; $P=6.0\u{W}$
+s$$R_p = \frac{6.0\cdot 12}{6.0+12} = 4.0\u{Ω}
+s$$I = \frac{12}{4.0+4.0} = 1.5\u{A}
+sAi capi del parallelo ci sono $V_p=4.0\cdot 1.5=6.0\u{V}$:
+s$$I_1 = \frac{6.0}{6.0} = 1.0\u{A}
+s$$I_2 = \frac{6.0}{12} = 0.50\u{A}
+s$$P = V_pI_1 = 6.0\u{W}
+c12/8 ~ 1.5
+c6/12 ~ 0.50
+#N.14.3
+qDue cariche $q_1=+4.0\u{µC}$ e $q_2=+1.0\u{µC}$ distano $30\u{cm}$. In quale punto il campo elettrico è nullo? Quanto vale lì il potenziale?
+hTra due cariche dello stesso segno i campi sono opposti. I potenziali invece si sommano.
+aA $20\u{cm}$ da $q_1$; $V=2.7\e{5}\u{V}$
+sSia $x$ la distanza da $q_1$:
+s$$\frac{4.0}{x^2} = \frac{1.0}{(30-x)^2}
+sPrendendo la radice, $x=2(30-x)$, quindi $x=20\u{cm}$. Il potenziale è
+s$$V = k\left(\frac{4.0\e{-6}}{0.20}+\frac{1.0\e{-6}}{0.10}\right)
+s$$V = 2.7\e{5}\u{V}
+sCampo nullo non significa potenziale nullo.
+ck*(4e-6/.2+1e-6/.1) ~ 2.7e5
+c60/3 ~ 20
+#O.23.5.fs-id1169736999795
+qLa bobina di un generatore ha $200$ spire e diametro $0.100\u{m}$, e ruota a $3600$ giri al minuto in un campo di $0.800\u{T}$. Trova la tensione massima e quella efficace.
+hLa tensione massima è $NBS\omega$. Trasforma i giri al minuto in radianti al secondo.
+a$474\u{V}$ massima, $335\u{V}$ efficace
+s$$\omega = \frac{3600\cdot 2\pi}{60} = 377\u{rad/s}
+s$$S = \pi\cdot 0.0500^2 = 7.85\e{-3}\u{m^2}
+s$$V_0 = 200\cdot 0.800\cdot 7.85\e{-3}\cdot 377 = 474\u{V}
+s$$V_{eff} = \frac{V_0}{\sqrt{2}} = 335\u{V}
+c60*2*pi ~ 377
+cpi*.05**2 ~ 7.85e-3
+c160*pi*.05**2*120*pi ~ 474
+c160*pi*.05**2*120*pi/sqrt(2) ~ 335
+#0.10
+qUna sbarra lunga $40\u{cm}$ scorre senza attrito su due rotaie orizzontali, chiuse da un resistore da $0.50\u{Ω}$, in un campo verticale di $0.60\u{T}$. Quale forza serve per tenerla a $3.0\u{m/s}$? Verifica il bilancio delle potenze.
+hLa corrente indotta fa nascere una forza magnetica che frena la sbarra.
+a$F=0.35\u{N}$; $1.0\u{W}$ forniti e $1.0\u{W}$ dissipati
+s$$fem = BLv = 0.60\cdot 0.40\cdot 3.0 = 0.72\u{V}
+s$$I = \frac{0.72}{0.50} = 1.44\u{A}
+s$$F = BIL = 0.60\cdot 1.44\cdot 0.40 = 0.35\u{N}
+sLa potenza della forza è $Fv=1.0\u{W}$. Nel resistore:
+s$$RI^2 = 0.50\cdot 1.44^2 = 1.0\u{W}
+c.6*.4*3 ~ 0.72
+c.72/.5 ~ 1.44
+c.6*1.44*.4 ~ 0.35
+c.5*1.44**2 ~ 1.0
+#O.21.6.fs-id3384990
+qUn condensatore da $100\u{pF}$ si carica attraverso un resistore da $75.0\u{MΩ}$. Quanto tempo impiega per arrivare al $90.0$% della tensione finale?
+hDurante la carica $V=V_0(1-e^{-t/RC})$.
+a$t=17.3\u{ms}$
+sLa costante di tempo è
+s$$RC = 75.0\e{6}\cdot 100\e{-12} = 7.50\e{-3}\u{s}
+sSi impone $1-e^{-t/RC}=0.900$, cioè $e^{-t/RC}=0.100$:
+s$$t = RC\ln 10 = 7.50\u{ms}\cdot 2.30 = 17.3\u{ms}
+c75e6*100e-12 ~ 7.50e-3
+c7.5*log(10) ~ 17.3
+#0.11
+qUn selettore di velocità usa un campo elettrico di $3.0\e{5}\u{V/m}$ e un campo magnetico di $0.50\u{T}$, perpendicolari tra loro. Quali ioni passano dritti? Poi gli ioni con carica $+e$ entrano nel solo campo magnetico e curvano con raggio $25\u{cm}$. Qual è la loro massa?
+hPassano dritti gli ioni per cui la forza elettrica e quella magnetica si equilibrano.
+aQuelli con $v=6.0\e{5}\u{m/s}$; $m=3.3\e{-26}\u{kg}$
+sDa $qE=qvB$:
+s$$v = \frac{E}{B} = \frac{3.0\e{5}}{0.50} = 6.0\e{5}\u{m/s}
+sNel solo campo magnetico $r=\frac{mv}{eB}$:
+s$$m = \frac{eBr}{v} = \frac{1.60\e{-19}\cdot 0.50\cdot 0.25}{6.0\e{5}} = 3.3\e{-26}\u{kg}
+sSono circa $20$ unità di massa atomica: è neon.
+c3e5/.5 ~ 6.0e5
+ce*.5*.25/6e5 ~ 3.3e-26
+c.5*.25*e/6e5/1.66e-27 ~ 20
+#0.12
+qUn condensatore piano ha armature di $200\u{cm^2}$ distanti $2.0\u{mm}$ ed è carico a $400\u{V}$. Viene staccato dalla batteria, poi le armature sono allontanate fino a $6.0\u{mm}$. Trova la nuova tensione e il lavoro fatto per allontanarle.
+hStaccato dalla batteria, il condensatore conserva la carica. La capacità invece diventa un terzo.
+a$V=1200\u{V}$, $L=1.4\e{-5}\u{J}$
+s$$C = \epsilon_0\frac{S}{d} = 8.85\e{-12}\cdot\frac{0.0200}{2.0\e{-3}} = 8.85\e{-11}\u{F}
+sLa carica resta uguale e la capacità è un terzo, quindi la tensione triplica: $V=1200\u{V}$.
+sL'energia iniziale è
+s$$E = \frac{1}{2}CV^2 = 7.1\e{-6}\u{J}
+sAnche l'energia triplica. Il lavoro è la differenza:
+s$$L = 3E-E = 2E = 1.4\e{-5}\u{J}
+ceps0*.02/.002 ~ 8.85e-11
+c.5*eps0*10*400**2 ~ 7.1e-6
+ceps0*10*400**2 ~ 1.4e-5
+#N.15.9
+qUna linea di resistenza $2.0\u{Ω}$ trasporta $1.0\u{MW}$. Calcola la potenza persa per effetto Joule se la trasmissione avviene a $220\u{kV}$, e poi a $22\u{kV}$. Che cosa se ne conclude?
+hTrova la corrente da $P=VI$. La potenza persa è $RI^2$.
+a$41\u{W}$ e $4.1\e{3}\u{W}$: con tensione $10$ volte minore si perde $100$ volte di più
+sA $220\u{kV}$:
+s$$I = \frac{1.0\e{6}}{2.2\e{5}} = 4.55\u{A}
+s$$RI^2 = 2.0\cdot 4.55^2 = 41\u{W}
+sA $22\u{kV}$ la corrente è $10$ volte più grande, e la perdita dipende dal suo quadrato:
+s$$RI^2 = 2.0\cdot 45.5^2 = 4.1\e{3}\u{W}
+sPer questo l'energia si trasporta ad alta tensione.
+c1e6/2.2e5 ~ 4.55
+c2*(1e6/2.2e5)**2 ~ 41
+c2*(1e6/2.2e4)**2 ~ 4.1e3
+#0.13
+qUn circuito RLC in serie ha $R=50\u{Ω}$, $L=0.20\u{H}$ e $C=20\u{µF}$, ed è collegato a $230\u{V}$ efficaci a $50\u{Hz}$. Trova l'impedenza e la corrente. A quale frequenza la corrente sarebbe massima?
+hLe reattanze sono $\omega L$ e $\frac{1}{\omega C}$. In risonanza si annullano a vicenda.
+a$Z=109\u{Ω}$, $I=2.1\u{A}$, $f_0=80\u{Hz}$
+sCon $\omega=2\pi\cdot 50=314\u{rad/s}$:
+s$$X_L = \omega L = 62.8\u{Ω}
+s$$X_C = \frac{1}{\omega C} = 159\u{Ω}
+s$$Z = \sqrt{50^2+(62.8-159)^2} = 109\u{Ω}
+s$$I = \frac{230}{109} = 2.1\u{A}
+sLa corrente è massima alla risonanza:
+s$$f_0 = \frac{1}{2\pi\sqrt{LC}} = 80\u{Hz}
+c100*pi*.2 ~ 62.8
+c1/(100*pi*20e-6) ~ 159
+csqrt(2500+(20*pi-1/(100*pi*20e-6))**2) ~ 109
+c230/sqrt(2500+(20*pi-1/(100*pi*20e-6))**2) ~ 2.1
+c1/(2*pi*sqrt(.2*20e-6)) ~ 80
+#O.23.2.fs-id1169738060612
+qUna bobina di $1000$ spire e diametro $20.0\u{cm}$ è perpendicolare al campo terrestre di $5.00\e{-5}\u{T}$. In $10.0\u{ms}$ viene ruotata fino a essere parallela al campo. Trova la forza elettromotrice media e la carica che passa, se il circuito ha resistenza $5.0\u{Ω}$.
+hConta solo la variazione totale del flusso. La carica è $\frac{N\,\Delta\Phi}{R}$.
+a$0.157\u{V}$, $q=3.1\e{-4}\u{C}$
+sIl flusso in ogni spira passa da $BS$ a zero:
+s$$BS = 5.00\e{-5}\cdot\pi\cdot 0.100^2 = 1.57\e{-6}\u{Wb}
+s$$fem = \frac{1000\cdot 1.57\e{-6}}{0.0100} = 0.157\u{V}
+s$$q = \frac{fem}{R}\Delta t = \frac{0.157}{5.0}\cdot 0.0100 = 3.1\e{-4}\u{C}
+sLa carica non dipende dalla durata della rotazione.
+c5e-5*pi*.01 ~ 1.57e-6
+c5e-5*pi*.01*1000/.01 ~ 0.157
+c5e-5*pi*.01*1000/5 ~ 3.1e-4
+#0.23
+qUna sferetta di massa $2.0\u{g}$ con carica $+50\u{nC}$ è appesa a un filo in un campo elettrico orizzontale. In equilibrio il filo forma un angolo di $15°$ con la verticale. Trova il campo e la tensione del filo.
+hSulla sferetta agiscono peso, forza elettrica e tensione. Scrivi l'equilibrio lungo i due assi.
+a$E=1.1\e{5}\u{V/m}$, $T=0.020\u{N}$
+sIn verticale $T\cos 15°=mg$, in orizzontale $T\sin 15°=qE$. Dividendo:
+s$$qE = mg\tan 15° = 0.01962\cdot 0.268 = 5.26\e{-3}\u{N}
+s$$E = \frac{5.26\e{-3}}{50\e{-9}} = 1.1\e{5}\u{V/m}
+s$$T = \frac{mg}{\cos 15°} = 0.020\u{N}
+c.002*g*tand(15) ~ 5.26e-3
+c.002*g*tand(15)/50e-9 ~ 1.1e5
+c.002*g/cosd(15) ~ 0.020
